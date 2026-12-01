@@ -1,42 +1,1132 @@
 {
   "AI": {
-    "pulled": 0,
-    "retained": 0,
-    "papers": []
+    "pulled": 30,
+    "retained": 10,
+    "papers": [
+      {
+        "arxiv_id": "2611.41836",
+        "title": "In Search of Machine Normativity: Towards an Approach to Study Normativity in Large Language Models",
+        "abstract": "As large language models (LLMs) and other AI systems are integrated into institutions, their individual behaviour no longer explains what they do collectively, whether political bots influence elections or pricing algorithms tacitly collude. Norms are a key ingredient for understanding and steering the emergent behaviour of AI and human-AI collectives, but existing definitions are poorly suited to the task. As Westra et al. (2024) argue for animals, prevailing definitions presuppose a human norm psychology, including shared intentionality and advanced belief attribution. Applied to AI, this framing restricts the search to norms produced by human-like cognition and misses norm-like processes that arise through different means. We propose a cognition-agnostic, behavioural definition that looks for norms in group-level regularities rather than individual psychological capacities. Following comparative work, a regularity is normative only if it is socially maintained; we operationalise social maintenance as three measurable properties: minimal social interaction (information flow), a stake, and the means to affect that stake. We add a multiple-equilibria criterion, under which different communities under similar conditions can converge on different stable regularities; this captures the arbitrariness characteristic of norms. The definition yields three tests that can be run on any multi-agent system. We apply them to two LLM case studies and argue that current research either seeks human-like psychology in LLMs or loads stakes into agents explicitly, and so cannot reveal the stakes LLMs bring with them. We propose a two-step approach that first detects normative regularities behaviourally and then investigates the mechanisms behind them, including emulated stakes inherited through training.",
+        "authors": [
+          "Stavros Anangou",
+          "Christoph Salge"
+        ],
+        "published": "2026-11-30T18:34:57Z",
+        "pdf_url": "https://arxiv.org/pdf/2611.41836v1",
+        "score": 0.6698
+      },
+      {
+        "arxiv_id": "2611.41723",
+        "title": "The second half of harness design: from agents to Bots",
+        "abstract": "The second half of harness design is moving AI from agents organized around tasks to Bots that keep taking part in work across tasks. Bots are able to actively accumulate and correct past experience, adjust goals within their authorization, and build long-term collaborative relationships with people and other Bots. Unlike agents, which people drive through conversation with a task in hand, Bots can be driven by a stream of pushed messages that carry no purpose of their own, and judge for themselves whether to act and what to do. AI may thus go beyond carrying out set research plans to shape how scientific questions form, how collaboration is organized, and how research resources are allocated. In this Perspective we propose four operational conditions for identifying Bots, with consciousness as a fifth condition for a mature Bot, and discuss their potential effects on research demand, collaborative networks, and research infrastructure, together with the questions of responsibility, risk, and evaluation that follow. We further offer three predictions that can be tested by 2029, explore how persistent AI individuals may take part in the research community, and suggest one possible path toward the formation of an AI society.",
+        "authors": [
+          "Zehua Zeng",
+          "Mengchen Wang",
+          "Yuesong Ch\u00e9rie Ding",
+          "Yingcheng Wu"
+        ],
+        "published": "2026-11-30T17:42:48Z",
+        "pdf_url": "https://arxiv.org/pdf/2611.41723v1",
+        "score": 0.6504
+      },
+      {
+        "arxiv_id": "2611.41809",
+        "title": "FormalGen: Agentic formalization and verification of physical mechanisms for compositional design",
+        "abstract": "Artificial intelligence (AI) is undergoing a transition from open-ended to formal mathematical reasoning. Can a similar transition be achieved in the physical sciences, where discovery also requires constructing, composing and testing representations of physical reality? Here we introduce FormalGen, a multi-agent framework that brings this paradigm to physics-driven design, applied to multiscale materials. Agents formalize published mechanisms as category-theoretic models, propose mutations with genetic operators, and use Lean to check behavioral claims before finite-element testing. In one mutation, agents couple sunflower phototropism to bamboo graded-wall mechanics through bending-induced fiber reorientation. The model predicts a 2.46-fold increase in flexural rigidity, and simulations yield 2.45-fold between prescribed orientations. Ranking by interface and domain compatibility finds 100 verified connections with 97% fewer candidates than connectivity-based ranking. From 8 to 32 mechanisms, proofs of individual laws increase fourfold while two-mechanism chains certified by proof reuse increase 27-fold, a basis for cumulative discovery.",
+        "authors": [
+          "Lee Marom",
+          "Markus J. Buehler"
+        ],
+        "published": "2026-11-30T18:24:26Z",
+        "pdf_url": "https://arxiv.org/pdf/2611.41809v1",
+        "score": 0.625
+      },
+      {
+        "arxiv_id": "2611.41696",
+        "title": "Platonic Reasoning: Open-World Multimodal Reasoning Without Training on Paired Data",
+        "abstract": "Science records the world in many modalities beyond language, from brain activity to physical simulations, and self-supervised encoders learn rich representations of them. Understanding what these encoders learn requires reasoning in language, but multimodal reasoning relies on large amounts of paired data that most modalities will never have. We introduce \\emph{Platonic Reasoning}, which lets a language model reason about a modality without training any network on paired data. Platonic Reasoning needs four ingredients: a frozen encoder of the modality, the {\\em anchor}, unpaired text about the modality, a generalist language model, and a few pairs. We prove that the anchor bounds how well any text encoder can align with it, and that every anchor admits a \\emph{Platonic JEPA} that reaches this bound, trained on text alone with \\emph{Platonic views}. \\emph{Platonic View Search} (PVS) finds these views automatically: our 109M-parameter Platonic JEPA, trained on Wikipedia alone, aligns with DINOv2 better than language models of up to 284B parameters. One linear map aligns the anchor with the Platonic JEPA and enables retrieval from text. Two recipes turn this alignment into reasoning: a language model fine-tuned on text alone to decode Platonic JEPA embeddings, or in-context learning with no training. With only 10 pairs, Platonic Reasoning answers blind open questions about physical simulations far better than the latest open-weight vision--language models (VLMs), Qwen3.8 and Gemma~4, even when these VLMs are fine-tuned on the same pairs, and the gap grows when the anchor chooses which samples to label. Platonic Reasoning also leads on the dynamics of single runs and captions sleep EEG and simulations better than the best fine-tuned VLM, opening a path to reason in language about the modalities of science that will never be paired with text.",
+        "authors": [
+          "Randall Balestriero",
+          "Yann LeCun"
+        ],
+        "published": "2026-11-30T17:31:59Z",
+        "pdf_url": "https://arxiv.org/pdf/2611.41696v1",
+        "score": 0.6028
+      },
+      {
+        "arxiv_id": "2611.41807",
+        "title": "Can Small Language Models Be Fine-Tuned to Reliably Reason about Cardinal Directions?",
+        "abstract": "Cohn and Blackwell (2024, 2025) found that small language models achieve substantially lower accuracy than large language models on cardinal direction reasoning tasks. This capability gap poses a substantial barrier to deploying spatially-aware autonomous agents on resource-constrained edge devices (e.g., real-time embodied robotics and local navigation agents). In this paper, we investigate whether small language models can be fine-tuned to reliably perform cardinal direction reasoning. Through a controlled, 11-part diagnostic ablation study on the benchmark of Cohn and Blackwell (2024) (hereafter referred to as the COSIT-CD benchmark), we evaluate a 1-billion-parameter model (gemma-3-1b-it) to reverse-engineer its spatial learning mechanics. We discover that text-based small language models do not possess an inherent capacity for cardinal direction reasoning; rather, their spatial deduction relies heavily on discrete syntactic pattern matching. We demonstrate that while In-Context Learning and generic spatial datasets (StepGame) fail to bridge this reasoning gap, targeted weight updates can teach the model to correctly apply conflicting spatial rules and ignore irrelevant vocabulary. Ultimately, we define the \"Minimum Viable Dataset\", a rigorously curated framework designed to isolate the exact syntactic thresholds required for cardinal direction reasoning. By explicitly mapping these syntactic structures, our model trained on this dataset achieves 100.00% accuracy on the COSIT-CD benchmark, demonstrating that reliable, domain-specific spatial logic can be embedded directly into highly constrained architectures. All scripts, datasets, and experimental results are publicly available at our GitHub repository (https://github.com/EncodedMind/Can-Small-Language-Models-reason-about-cardinal-directions).",
+        "authors": [
+          "Dimitrios Andreakis",
+          "Robert E. Blackwell",
+          "Anthony G. Cohn",
+          "Manolis Koubarakis"
+        ],
+        "published": "2026-11-30T18:24:02Z",
+        "pdf_url": "https://arxiv.org/pdf/2611.41807v1",
+        "score": 0.6024
+      },
+      {
+        "arxiv_id": "2611.41901",
+        "title": "EnvOpt: Closed-Loop Environment Optimization for Agent Post-Training",
+        "abstract": "Data-centric recursive self-improvement (RSI) seeks to improve a model by repeatedly turning its evolving behavior into new training data. For tool-using agents, sustaining this process is more difficult because the data are executable environments: each round must preserve a coherent and tight connection from observed behavior to training intent, executable realization, and realized learning outcomes. Our analysis finds that even a capable agent frequently loses this connection, showing an incomplete understanding of model behavior, unfaithful implementation of intended environments, and ineffective use of feedback across iterations. To address these challenges, we introduce \\method{}, a framework that organizes environment evolution around traceable training targets. It combines a traceable behavioral map to expose recurring patterns, iterative environment construction to faithfully realize training targets as executable environments, and target-conditioned context refinement to facilitate accumulated feedback utilization. This turns environment generation from a sequence of isolated attempts into a closed-loop data improvement process that adapts as the target model changes. Extensive experiments on $\u03c4^2$-Bench, BFCL-v4, and AppWorld show that \\method{} yields substantial improvements in the target model's performance, while the vanilla agent baseline shows no consistent improvement trend.",
+        "authors": [
+          "Zisu Huang",
+          "Zicong Zhang",
+          "Jingwen Xu",
+          "Rui Wang",
+          "Yifan Yang",
+          "Muzhao Tian",
+          "Xuemei Gao",
+          "Qi Dai",
+          "Bei Liu",
+          "Kai Qiu",
+          "Dongdong Chen",
+          "Xiaoqing Zheng",
+          "Chong Luo"
+        ],
+        "published": "2026-11-30T18:59:23Z",
+        "pdf_url": "https://arxiv.org/pdf/2611.41901v1",
+        "score": 0.5922
+      },
+      {
+        "arxiv_id": "2611.41888",
+        "title": "The Emergence of Action Spaces in Reinforcement Learning",
+        "abstract": "In reinforcement learning, the form of the actions an agent can produce is usually specified before training. In this study, we developed YamRL, a general-purpose method for generating action spaces that learns through interaction with the environment which values to produce as actions. A recurrent neural network generates byte sequences, and a shared decoder converts them into values. The environment determines whether it can execute each value. We used the same YamRL configuration and the same reinforcement learning algorithm in three tasks that required an integer command, a two-component control signal, and a floating-point force, respectively. We trained on each task separately and solved all three tasks. These results show that a common initial mechanism can acquire effective actions of different types and dimensions through interaction with the environment.",
+        "authors": [
+          "Dengzhe Hou",
+          "Fangzhou Lin",
+          "Xueying Zhan",
+          "Kazunori D Yamada"
+        ],
+        "published": "2026-11-30T18:54:08Z",
+        "pdf_url": "https://arxiv.org/pdf/2611.41888v1",
+        "score": 0.588
+      },
+      {
+        "arxiv_id": "2611.41820",
+        "title": "A Self-Hosted, Time-Budgeted Agent for Lean Proof Refactoring with an Open-Weight Model",
+        "abstract": "We describe our open-track entry in the Lean Refactor Arena, a general LLM agent harness for formal theorem proving and proof refactoring rather than a trained model: it applies to any Lean 4 proof (including Mathlib-based projects), and its prompts contain no proof techniques or content written for particular problems. A single open-weight LLM, Qwen3.8-Flash-Next in its FP8 release without fine-tuning, is served with vLLM on four A100 80 GB GPUs and drives one tool-calling agent per problem, while the node's CPUs compile, measure and search around it. The agent edits the reference proof through tools that compile and score it in the problem's own Lean project, and every valid proof is kept as a scored candidate. Each problem runs a discovery and then a refinement phase; long conversations are rebuilt from checkpoints, model-free passes improve the best candidate, and the final choice compiles candidates on every Lean version the problem lists. All problems run concurrently in one job that ends within the 48-hour limit, setup included (the submitted proofs took 47.8 hours from the first setup step, selection included). Self-hosting on A100 required three compatibility fixes, and the context length at which a conversation is rebuilt has a sweet spot: shorter contexts score less per request, while longer ones overflow the GPU KV cache and evict cached prefixes at 60 concurrent problems (at 80k, throughput falls from about 1,700 to 530 output tokens/s). The submitted run uses 60k with CPU KV offloading. The submitted proofs score 79.25 Combined (62.48% length reduction, 76.96% heartbeat reduction, 98.3% zero-shot), and every one is fully checked by Lean's kernel. Code: https://github.com/grenadeComing/lean-refactor-arena",
+        "authors": [
+          "Ke Zhang",
+          "Pengzhen Lin",
+          "Zhouxing Shi",
+          "Maziar Raissi"
+        ],
+        "published": "2026-11-30T18:27:01Z",
+        "pdf_url": "https://arxiv.org/pdf/2611.41820v1",
+        "score": 0.583
+      },
+      {
+        "arxiv_id": "2611.41869",
+        "title": "MExAS: Measuring Exhaustive Agentic Search",
+        "abstract": "Language model-powered agents have become a popular approach to querying document corpora, providing users with easy access to vast amounts of data. However, prior work on agentic search has largely overlooked the problem of exhaustive search: identifying every relevant answer within a large-scale corpus. This setting is particularly important in high-stakes domains such as law and medicine, where failing to retrieve even a single relevant legal case or treatment option can have serious consequences. To address this gap, we introduce MExAS, a benchmark for systematically evaluating the exhaustive search capabilities of agents. MExAS introduces exhaustive search tasks over 10 corpora in fact-checking, programming, law, and medicine. Using MExAS, we evaluate the performance of frontier search agents built with the Codex and Claude Code harnesses. Our results show that all agents struggle on exhaustive search tasks, with the top performing Opus 5.5 reaching just 64.4% F1. Importantly, our analysis reveals misleading behavior, as Codex agents rarely acknowledge that their results may be incomplete even when reviewing less than 50% of the corpus. These findings underscore the limitations of existing agents in tackling exhaustive search tasks. Our codebase and data are publicly available at: https://huggingface.co/datasets/CogComp/MExAS",
+        "authors": [
+          "Lyuxin David Zhang",
+          "Dan Roth",
+          "Tomer Wolfson"
+        ],
+        "published": "2026-11-30T18:48:23Z",
+        "pdf_url": "https://arxiv.org/pdf/2611.41869v1",
+        "score": 0.5796
+      },
+      {
+        "arxiv_id": "2611.41827",
+        "title": "Reciprocal World Models: Mutual Refinement of Planning and Imagination",
+        "abstract": "World models support decision-making by predicting the consequences of actions. In sequential action-then-observation generation, however, the action remains fixed as its imagined outcome unfolds, preventing emerging visual evidence from revising that decision. To address this, we introduce the Reciprocal World Model (RecWM), which enables planning and imagination to refine each other within a rollout step. RecWM jointly generates reasoning, actions, and observations through masked discrete diffusion. To support reciprocal refinement, two-stage training first develops action-conditioned observation prediction and action inference from visual context, then learns joint generation. At inference, Reciprocal Decoding (RecD) brings these capabilities together to reassess committed actions and visual tokens under modified masks, selectively re-masking unsupported predictions for regeneration. Experiments on instruction-guided world modeling across grid-based gaming and egocentric navigation show improvements in planning, visual prediction, action-observation consistency, and reasoning grounding. Adding reciprocal checks to joint decoding raises average planning success from 70.9% to 79.1% and reduces final-frame DreamSim from 0.155 to 0.130. A paired step-level analysis further shows that triggered revisions yield a net improvement in action-observation consistency.",
+        "authors": [
+          "Yifei Dong",
+          "Fengyi Wu",
+          "Yetong Sha",
+          "Lingdong Kong",
+          "Wei Chow",
+          "Qi Dai",
+          "Jiachen Li",
+          "Karen Leung",
+          "Zhi-Qi Cheng"
+        ],
+        "published": "2026-11-30T18:30:56Z",
+        "pdf_url": "https://arxiv.org/pdf/2611.41827v1",
+        "score": 0.5756
+      }
+    ]
   },
   "ML": {
-    "pulled": 0,
-    "retained": 0,
-    "papers": []
+    "pulled": 30,
+    "retained": 10,
+    "papers": [
+      {
+        "arxiv_id": "2611.41887",
+        "title": "Computational Complexity of Data-Driven Configuration for Integer Programming, Clustering, and Learning Algorithms",
+        "abstract": "Data-driven algorithm design selects configurations for application-specific inputs, but computing an empirically optimal configuration can itself be difficult. We study this problem for integer programming, clustering, and learning algorithms. For one rank-one Chv\u00e1tal-Gomory cut, choosing shared multipliers across integer programs is NP-complete and exhibits constant-additive approximation hardness. Choosing a power-mean linkage exponent that realizes a prescribed root split (target 2-cluster) is NP-hard. Tuning one scalar Lasso penalty to achieve zero standard squared validation error on a compact interval bounded away from zero is NP-complete. We establish NP-hardness of constant-step-size gradient-descent ERM on piecewise-quadratic objectives and statistical capacity lower bounds for step sizes, schedules, and initialization. We complement our worst-case hardness results with some positive results under smoothed analysis. Independent Gaussian design perturbations yield polynomial expected Lasso path length, we obtain sharper bounds than Li and Singer. In power-mean linkage clustering, independent bounded-density distances yield polynomial expected number of distinct cluster trees and oracle-efficient ERM. Conversely, an enhanced aggregated-CG construction remains hard under independently perturbed nonzero coefficients.",
+        "authors": [
+          "Dravyansh Sharma"
+        ],
+        "published": "2026-11-30T18:53:45Z",
+        "pdf_url": "https://arxiv.org/pdf/2611.41887v1",
+        "score": 0.7124
+      },
+      {
+        "arxiv_id": "2611.41815",
+        "title": "Optimal Learning of Logical Semantics from Data",
+        "abstract": "A learner that induces logic programs from a template $L$ of $N$ candidate Horn clauses is handed the $2^N$ clause-sets $S\\subseteq L$, but most of them deduce the same facts. What it can actually learn is the set $\u03a9_L$ of realizable deductive closures, the distinct meanings (semantic contents) the template can express. Learning theory takes the hypothesis class as given; here it is not. $\u03a9_L$ exists only implicitly, as the image of a least-fixpoint map, and its size, its VC and Littlestone dimensions, and even a way to run the optimal learners over it become available only once it is constructed. We construct it for two recursive families. For the bandwidth-$d$ reachability template on $n$ atoms the semantic capacity $C(L)=\\log_2|\u03a9_L|$ is $n\\log_2\u03c1_d$ bits, with $\u03c1_d$ the $d$-bonacci constant, against about $dn$ syntactic bits; for nonlinear transitive closure on $m$ constants it is $\\tfrac14 m^2(1+o(1))$ bits. Standard finite-class results applied to $\u03a9_L$ then become closed-form rates: Halving makes at most $C(L)$ mistakes, the minimax log-loss (Shtarkov) regret equals $C(L)$ once the queries separate the contents, and the agnostic $0/1$ regret is $\u0398(\\sqrt{C(L)\\,T})$ for both families, whose Littlestone dimension is of order $C(L)$. Under random base facts, the size of a content and its semantic compression (how much of a random program its meaning makes redundant) share a sharp threshold at one base fact per constant: below it the meaning determines the program up to $O(\\log m)$ bits, above it a constant fraction of the program is redundant. On real data (Padgett's Florentine families and WordNet) the $2^{40}$ clause-sets of the Florentine template collapse onto $4{,}104$ contents. Under label noise, version-space pruning loses the target in every run, while exponential weights over $\u03a9_L$ stays within its regret bound.",
+        "authors": [
+          "Anagha Tiwari",
+          "Alexander G. Gray",
+          "Jonathan Lenchner",
+          "Sasha Rubin",
+          "Nick Feamster",
+          "Wojciech Szpankowski"
+        ],
+        "published": "2026-11-30T18:26:06Z",
+        "pdf_url": "https://arxiv.org/pdf/2611.41815v1",
+        "score": 0.634
+      },
+      {
+        "arxiv_id": "2611.41683",
+        "title": "When Should Self-Training Be Reversed? Geometry, Entropy, and Sampler Compensation in Generative Models",
+        "abstract": "Negative extrapolation from self-training, introduced by NEON (arXiv:2510.03597), can improve generated samples without additional real data: one briefly fine-tunes a model on samples from its own inference pipeline and then moves its parameters in the opposite direction. The motivating explanation is that practical samplers are mode seeking, in the sense that their outputs concentrate on high-density regions of the current model, so self-training amplifies this bias and reversal corrects it. We show that this sharpening property alone does not determine the sign. It specifies how the synthetic distribution differs from the current model, but not where that model lies relative to the data distribution; the same sharpening transformation can therefore make reversal either beneficial or harmful to the learned model. For negative-log-likelihood training with global power tempering as the mode seeking map, the synthetic population gradient is exactly a R\u00e9nyi-entropy gradient: self-training follows entropy descent and negative extrapolation entropy ascent, so model correction becomes a directional alignment question. This entropy direction measures transformation-induced volume change, and on elliptical families an explicit radial-score statistic decides whether increasing volume helps, simplifying in the $d$-dimensional Gaussian case to $\\mathrm{tr}(\u03a3^{-1}\u03a3_\\star) > d$. We then separate this model-side question from the quality of the distribution actually emitted by an inference procedure. A local compositional theory distinguishes model error, sampler distortion, the training response, and the sampler response, yielding different criteria for model correction and sampler compensation. A self-training displacement is therefore best viewed as a probe of the composed model-sampler-training system, not as a universal estimate of model error.",
+        "authors": [
+          "Keshav Goyal",
+          "Suraj Yadav"
+        ],
+        "published": "2026-11-30T17:26:05Z",
+        "pdf_url": "https://arxiv.org/pdf/2611.41683v1",
+        "score": 0.6259
+      },
+      {
+        "arxiv_id": "2611.41906",
+        "title": "When and Why Muon Wins: A Complexity-Theoretic Separation from SGD",
+        "abstract": "Matrix-sign optimizers such as Muon show strong empirical gains in LLM pretraining, yet a theoretical explanation for their superiority over standard Stochastic Gradient Descent (SGD) remains elusive. A fundamental barrier is that under classical Euclidean smoothness and finite variance assumptions, SGD is already minimax optimal, leaving no room for any worst-case complexity improvement. We show that a strict complexity separation emerges once the optimization framework aligns with the matrix structure of neural network parameters. Specifically, we study smooth matrix optimization under the operator norm, measure stationarity via the nuclear norm, and bound the covariance of stochastic gradient noise by a positive semidefinite matrix $\u03a3^2$. Under this formulation, we establish matching upper and lower complexity bounds for Muon without explicit dimension factors. By contrast, we prove matching upper and lower bounds for both vanilla SGD and SGD with momentum (SGDM), showing that Euclidean updates inevitably suffer dimension penalties. In particular, SGD and SGDM incur an order-$m$ slowdown in the deterministic term and an order-$m\u03c7(\u03a3)$ slowdown in the stochastic term, where $m$ is the smaller matrix dimension and $\u03c7(\u03a3)=m\\|\u03a3\\|_F^2/\\|\u03a3\\|_*^2\\in[1,m]$ characterizes the spectral concentration of the gradient noise. Consequently, Muon achieves a provable complexity speedup over SGD and SGDM ranging from $\u0398(m)$ under isotropic noise to $\u0398(m^2)$ under spectrally concentrated noise. Extensive experiments across CNNs and LLMs up to 7B scale confirm that LLM layers exhibit strong spectral noise concentration, where Muon substantially accelerates pretraining, whereas CNN layers remain nearly isotropic, where the performance gap indeed vanishes. Together, we provide a rigorous theoretical and empirical characterization of when and why Muon outperforms SGD.",
+        "authors": [
+          "Hongyi Tao",
+          "Dingzhi Yu",
+          "Difan Zou",
+          "Lijun Zhang"
+        ],
+        "published": "2026-11-30T18:59:37Z",
+        "pdf_url": "https://arxiv.org/pdf/2611.41906v1",
+        "score": 0.6239
+      },
+      {
+        "arxiv_id": "2611.41765",
+        "title": "Debiasing Sketched Ridge Regression: A Functional Estimation Perspective",
+        "abstract": "We study sketched ridge regression through the lens of functional estimation. The sketched solution is a plug-in estimator of a nonlinear function of a second-moment/covariance matrix. Within this framework, we analyze two classical bias-reduction principles---iterative bootstrap and linear aggregation across multiple estimators. We show that these resampling-based procedures cancel low-order bias terms and yield higher-order bias decay in the sketch size without increasing the order of the computational complexity. Concretely, let $A\\in\\mathbb{R}^{n\\times r}$ have full column rank $r$ and let the sketch size be $s$. For Gaussian sketching, a $k$-step iterative bootstrap estimator achieves bias of order $(\\sqrt{r/s})^{k+2}$. For linear aggregation over $m$ plug-in estimators with different sketch sizes, we obtain bias of order $(\\sqrt{r/s})^{m+1}$ for Gaussian sketching and corresponding result for common discrete sketches, including uniform and leverage score sampling.",
+        "authors": [
+          "Yucong Liu",
+          "Florian Sch\u00e4fer"
+        ],
+        "published": "2026-11-30T18:03:25Z",
+        "pdf_url": "https://arxiv.org/pdf/2611.41765v1",
+        "score": 0.6128
+      },
+      {
+        "arxiv_id": "2611.41894",
+        "title": "Hodge Spectral Concentration in Simplicial Complex Neural Networks",
+        "abstract": "Simplicial neural networks extend learning on graphs to higher-order topological structures, but the dynamics of feature propagation in these networks remain understudied. We develop a framework that characterizes these dynamics through the Hodge decomposition: rather than a single energy, as used for over-smoothing and -sharpening in graph neural networks, we track the feature-normalized lower and upper Hodge Rayleigh quotients separately. This decouples spectral concentration from changes in feature magnitude and retains information about the gradient and curl subspaces, allowing us to distinguish three forms of spectral concentration: harmonic-dominant, gradient-dominant, and curl-dominant dynamics. For linear simplicial convolutions with independent, symmetric weights, we first show that the dynamics are a gradient flow of a learnable energy and derive three competing growth rates associated with the harmonic and highest-frequency gradient and curl eigenspaces, then show that these rates determine the asymptotic regime for almost every input. We further bound how far each Rayleigh quotient is from its predicted limit at any finite depth, extend this bound to elementwise nonlinearities such as tanh under certain conditions, and show that the results hold at every simplicial rank. Computed from the learned weights and Hodge frequencies, these rates provide a post-training diagnostic of which eigenspace the normalized features concentrate in. We instantiate our framework with normalized propagation choices, including an adjacency-like form that recovers graph convolution at rank zero. Finally, experiments on synthetic edge classification, ocean-drifter trajectory prediction, and additional real-world datasets with nonlinear flows and other simplicial architectures validate the predictions and illustrate how supervision and the choice of propagation operator select the regime.",
+        "authors": [
+          "Iris Liao",
+          "Maximilian Krahn",
+          "Emre Ulusoy",
+          "Lennart Bastian",
+          "Tolga Birdal"
+        ],
+        "published": "2026-11-30T18:55:24Z",
+        "pdf_url": "https://arxiv.org/pdf/2611.41894v1",
+        "score": 0.6128
+      },
+      {
+        "arxiv_id": "2611.41712",
+        "title": "Cut Rank of Coalitional Value Tensors Counts Cross-Cut Harsanyi Interactions",
+        "abstract": "Shapley-type explanations of machine learning models, including large language models (LLMs), are computed from a value function on the $2^N$ coalitions of $N$ players, stored as an order-$N$ tensor. In a tensor-train or matrix product state representation, the smallest bond dimension at a cut $L|R$ is the Schmidt rank $\u03c7$ of the unfolding. We show that $\u03c7$ counts, to within two, the linearly independent interaction patterns that cross the cut: $\\mathrm{rank}\\,C\\le\u03c7\\le\\mathrm{rank}\\,C+2$, where $C$ is the matrix of Harsanyi dividends of coalitions with players on both sides. For dividends supported on a given family of coalitions the generic $\u03c7$ is a bipartite matching number, which gives closed forms for games of degree at most $k$. Symmetric, threshold and glove games have $\u03c7\\le\\min(|L|,|R|)+1$ although their dividends can be dense, additive games with nonzero weights on both sides have $\u03c7=2$, and pairwise games are fixed to within two by their cross-cut interaction matrix. As quantum states, nondegenerate additive and multiplicative games are locally equivalent to the W and Greenberger-Horne-Zeilinger states. Numerical ranks obey the sandwich up to factors $\\varphi^{\\pm N}$, with $\\varphi$ the golden ratio, and losslessly in the Walsh-Hadamard (Fourier) basis, where the cross-cut block is a rescaled Banzhaf interaction matrix. Let $\u03b3$ be the variance share of the Fourier coefficients that straddle the cut. For $\u03b3\\le1-2^{1-\\min(|L|,|R|)}$ we give the largest R\u00e9nyi-$\u03b1$ entropy compatible with $\u03b3$ and the cut size. For $\u03b3>0$ it is bounded uniformly in $N$ for $\u03b1>1$ and unbounded for $\u03b1\\le1$, and no lower bound in terms of $\u03b3$ exists. All bounds were checked on 6,720 random games and structured families. Exact value tensors of six LLMs on sentiment sentences have moderate ranks, smaller in the word order than in random orders.",
+        "authors": [
+          "Oguzhan Katar"
+        ],
+        "published": "2026-11-30T17:40:25Z",
+        "pdf_url": "https://arxiv.org/pdf/2611.41712v1",
+        "score": 0.6
+      },
+      {
+        "arxiv_id": "2611.41793",
+        "title": "Scaling Up Nonlinear Constraint Enforcement in Neural Networks via Adaptive Screening",
+        "abstract": "Hard-constrained neural networks can provide fast surrogates for optimization and simulation problems, but iterative constraint-enforcement layers become costly when the number of constraints is large. To address this gap, we introduce Screened HardNet++, a nonlinear constraint-enforcement method that iteratively corrects neural-network outputs using local constraint linearizations while adaptively selecting active constraints. At each iteration, the proposed method uses scaled margins to screen out inequalities that are safely within their bounds, thereby avoiding computation involving constraints that are safely inactive. We show that this screening rule retains the exponential decay of constraint violations of HardNet++. Furthermore, we establish universal approximation for any fixed number of iterations and, under stronger assumptions, for the limiting correction. We also show that raw-network approximation-error bounds transfer uniformly over iteration counts and batch sizes, so a sufficient raw-network parameter budget for a prescribed accuracy can be chosen independently of the correction depth. We evaluate the approach on AC optimal power flow for the IEEE 118-bus system. With 100 correction iterations, screened HardNet++ retains on average 21.5 of 372 flow constraints per iteration and achieves constraint violations and objective quality comparable to an unscreened 500-iteration model, while reducing inference time from 34.4 ms to 6.1 ms per instance. These results demonstrate that adaptive screening can substantially improve the scalability of iterative hard constraint enforcement without sacrificing feasibility or solution quality.",
+        "authors": [
+          "Andrea Goertzen",
+          "Juho Bae",
+          "Navid Azizan"
+        ],
+        "published": "2026-11-30T18:19:32Z",
+        "pdf_url": "https://arxiv.org/pdf/2611.41793v1",
+        "score": 0.596
+      },
+      {
+        "arxiv_id": "2611.41862",
+        "title": "Sampler Replay: Train The Sampler Not The Trainer in Reinforcement Learning with Verifiable Rewards",
+        "abstract": "Train-inference mismatch is a well-known problem that degrades reinforcement learning with verifiable rewards (RLVR) performance. This problem is currently framed as training the trainer with samples coming from an imperfect version of itself: a sampler optimized to meet some efficiency criteria. Therefore, current RLVR algorithms are designed to account for the discrepancy in the trainer's gradient due to the sampler's off-policy rollouts. In this paper, we reframe the problem: we argue that RLVR should strive to \\emph{train the sampler}, since it is the sampler's performance at test time that we ultimately care about. Therefore, we view the trainer merely as a mechanism to get an approximation of the sampler's true gradient. We propose \\emph{Sampler Replay}, an algorithm that replays the sampler's hidden states, logits, and routing decisions in the trainer's forward pass to better approximate the sampler's gradient. Across tasks and model scales, we show that Sampler Replay stabilizes training under severe train-inference mismatch induced by quantization (weights, activations, KV cache), weight perturbation, and staleness, outperforming strong baselines. Furthermore, we show that Sampler Replay is a generalization of techniques that have been widely used in the literature to address TIM but that, so far, have been treated independently. Notably, we mathematically prove that Score Centering is a special case of Sampler Replay, where only the logits are replayed.",
+        "authors": [
+          "Milad Aghajohari",
+          "Kamran Chitsaz",
+          "Sarath Chandar",
+          "Alessandro Sordoni",
+          "Michael Noukhovitch",
+          "Aaron Courville"
+        ],
+        "published": "2026-11-30T18:45:22Z",
+        "pdf_url": "https://arxiv.org/pdf/2611.41862v1",
+        "score": 0.5869
+      },
+      {
+        "arxiv_id": "2611.41893",
+        "title": "FlowSplat: Global Gaussian Allocation for Sparse-View Reconstruction Using Normalizing Flows",
+        "abstract": "Gaussian Splatting has become a widely adopted 3D scene representation, combining high visual fidelity with fast rendering. Although the local appearance of primitives is relatively straightforward to optimize, allocating a finite set of primitives across an entire scene is a challenging global optimization problem. Per-scene optimization techniques typically address this through heuristics for initialization, densification, and pruning. In feed-forward reconstruction, where these heuristics are difficult to apply, primitive allocation often relies on pixel-aligned prediction or decoders with learned queries that have fixed budgets. We introduce FlowSplat, a feed-forward scene reconstruction model that learns to predict a global primitive allocation by modeling a scene-conditioned continuous distribution over 3D space. We represent this distribution using normalizing flows, trained end-to-end from rendering losses without direct 3D supervision. By sampling primitive positions from a continuous distribution, FlowSplat decouples the primitive count from the model architecture, allowing a single model to operate across a wide range of inference-time sampling budgets. FlowSplat achieves state-of-the-art reconstruction quality with fewer primitives than prior methods, and further improves with larger primitive counts at inference time, without additional training.",
+        "authors": [
+          "Guy Levy",
+          "Dana Cohen-Bar",
+          "Dor Verbin",
+          "Or Patashnik",
+          "Daniel Cohen-Or"
+        ],
+        "published": "2026-11-30T18:55:21Z",
+        "pdf_url": "https://arxiv.org/pdf/2611.41893v1",
+        "score": 0.5805
+      }
+    ]
   },
   "DL": {
-    "pulled": 0,
-    "retained": 0,
-    "papers": []
+    "pulled": 30,
+    "retained": 10,
+    "papers": [
+      {
+        "arxiv_id": "2611.41819",
+        "title": "Prefix-LM: Prefix-Invariant Transformers for Width-Adaptive Progressive Inference",
+        "abstract": "LLMs require a significant amount of resources during autoregressive generation, but not all tokens are equal. Token prediction is a task of varying difficulty, but monolithic architectures allocate the same compute regardless of the difficulty of prediction. Progressive inference, where representations are incrementally computed and refined as needed, can address this challenge. This has traditionally been achieved through early-exiting methods that operate along the depth dimension of the network. Elastic networks that operate along the width dimension can select a different computational budget per input, but the resulting outputs cannot be progressively refined. We identify the missing property as prefix invariance: the intermediate representations of smaller submodels are prefixes of larger ones. To this end, we propose Prefix-LM: an architectural design that achieves prefix invariance by enforcing block-triangular maps, enabling KV cache sharing and full reuse of intermediate computations. We apply Prefix-LM at the 1B scale, demonstrating practical speedups and establishing prefix invariance as a useful foundation for adaptive computation.",
+        "authors": [
+          "Riccardo Zaccone",
+          "Avi Trost",
+          "Mart\u00edn Bravo",
+          "Xinyang Xu",
+          "Alexander Yun",
+          "Frederic Sala",
+          "Carlo Masone",
+          "Stefanos Laskaridis",
+          "Samuel Horv\u00e1th"
+        ],
+        "published": "2026-11-30T18:26:55Z",
+        "pdf_url": "https://arxiv.org/pdf/2611.41819v1",
+        "score": 0.647
+      },
+      {
+        "arxiv_id": "2611.41840",
+        "title": "ABD-TDA:Attention-Based Deep and Topological Feature Fusion for Histopathological Cancer Classification",
+        "abstract": "Accurate histopathological image classification remains challenging due to substantial morphological and structural variability across cancer types. While Vision Transformers (ViTs) capture global visual information through self-attention, they do not explicitly represent the topological organization of tissue structures. We propose ABD-TDA, a deep and topological feature fusion framework that combines transformer-based visual features with complementary topological descriptors. A pretrained ViT extracts a 768-dimensional visual representation, while a dedicated topological branch processes 1,200 Betti-0 and Betti-1 features derived from RGB and HSV color spaces. The resulting 64-dimensional topological representation is fused with the ViT features for classification. We evaluate ABD-TDA on the ICIAR2018 breast cancer and UT-Osteosarcoma bone cancer datasets, containing four and three classes, respectively. The framework achieves 94.10\\% and 96.54\\% accuracy, with macro-AUC scores of 99.42\\% and 99.65\\%, respectively. Ablation results show consistent improvements from feature fusion, increasing accuracy from 92.67\\% with ViT alone to 94.10\\% on ICIAR2018 and from 94.15\\% to 96.54\\% on UT-Osteosarcoma. These results demonstrate that topological descriptors provide complementary structural information to transformer-based visual features, leading to more discriminative representations for histopathological cancer classification.",
+        "authors": [
+          "Faisal Ahmed"
+        ],
+        "published": "2026-11-30T18:36:36Z",
+        "pdf_url": "https://arxiv.org/pdf/2611.41840v1",
+        "score": 0.6222
+      },
+      {
+        "arxiv_id": "2611.41797",
+        "title": "RoMA: VLM as Universal Robot Policy via Environment Scaling",
+        "abstract": "Everyday world knowledge, coding, 2D grounding, and mathematics already give vision-language models (VLMs) the capabilities to model 3D physical scenes in code and infer 3D geometry from RGB images. We introduce RoMA, showing that VLMs can turn these native capabilities into both an agentic world model and an end-to-end robot policy. (i) VLM as agentic world model: a VLM coding agent synthesizes 5,000 executable simulation environments, each with an automatically verified success check, enabling RoMA-27B to train with zero external robot data or human demonstrations. (ii) VLM as robot policy: post-training Qwen3.8-27B inside these environments activates closed-loop physical reasoning, combining native 2D grounding, calibrated math over numerical camera and robot inputs, and iterative feedback to plan primitive actions without external perception tools while preserving multimodal and mathematical reasoning on seven benchmarks. (iii) Zero-shot transfer: RoMA-27B transfers directly to unseen simulators, hardware setups, and the real world. Scaling the pool from 100 to 5,000 environments lifts LIBERO-Pro success from 11.07% to 56.07%, with Spatial reaching 70.8% and surpassing policies trained directly with RL on LIBERO. On RoboLab-120, RoMA-27B achieves the highest overall success at 39.3% and a 53.0 Score, outperforming both DROID-trained policies and Isaac Sim RL models. In the real world, it achieves 76.7% success across 30 trials on high-precision tasks including tight-clearance insertion, upright stacking, and multi-stage manipulation. These results show that VLMs can both model physical worlds and act zero-shot via environment scaling, offering a direct path toward universal robot policies.",
+        "authors": [
+          "Siyuan Hu",
+          "Haiwen Diao",
+          "Kairui Hu",
+          "Weichen Fan",
+          "Ziwei Liu"
+        ],
+        "published": "2026-11-30T18:21:28Z",
+        "pdf_url": "https://arxiv.org/pdf/2611.41797v1",
+        "score": 0.6106
+      },
+      {
+        "arxiv_id": "2611.41879",
+        "title": "Vision in the Era of Agents: Toward Recursive Self-Improvement",
+        "abstract": "Large language model (LLM) agents have emerged as a paradigm for goal-directed problem solving, leveraging reasoning, planning, and tool use to accomplish complex tasks. Beyond text-based applications, these capabilities are increasingly being extended to visual domains, where visual agents ground their decisions and actions in images, videos, and interactive feedback. This paper provides a systematic overview of recent advances in these visual agents. We first conceptualize visual agents as systems in which one or more models operate within an associated agent harness. We then categorize mechanisms for improving agent capabilities by the depth of experience-driven change in these systems, distinguishing within-task adaptation, self-evolution, and recursive self-improvement (RSI). For each level, we review representative methods across visual understanding, generation, computer use, and embodied interaction, examining their sources of experience, targets of change, and underlying mechanisms. Relevant benchmarks and evaluation protocols are also summarized, providing a reference for evaluating visual agents across diverse tasks and settings. To support further research, resources are available at http://visual-agent-survey.github.io",
+        "authors": [
+          "Dong Chen",
+          "Shuai Ge",
+          "Yu Fu",
+          "Xiangyu Ren",
+          "Zhihao Zhang",
+          "Hao Wang",
+          "Changshuo Wang",
+          "Jiayi Ji",
+          "Henghui Ding",
+          "Shuting He"
+        ],
+        "published": "2026-11-30T18:51:01Z",
+        "pdf_url": "https://arxiv.org/pdf/2611.41879v1",
+        "score": 0.6095
+      },
+      {
+        "arxiv_id": "2611.41864",
+        "title": "It's Not Too Late to Boost Your Latents: Semantic-Aware Decoding for Latent Generative Models",
+        "abstract": "Latent diffusion models increasingly exploit semantic representations from vision foundation models to improve image generation. Yet models that jointly generate these representations alongside VAE latents discard them at decoding time, reconstructing images from the latents alone. We introduce semantic-aware decoding, which conditions the decoder on both representations while keeping the pretrained generator and latent space fixed. We further show that useful semantics need not be jointly generated: semantics extracted from a reconstruction and fed back to the semantic-aware decoder already improve generation, suggesting that conventional decoders do not fully exploit the information available in the latents. Building on this observation, we train a semantic projector that predicts semantics directly from the latents, extending semantic-aware decoding to models that generate only VAE latents without an additional reconstruction at inference. Experiments on ImageNet demonstrate improved generation across SiT, REPA, REG, ReDi, CoReDi, and REGLUE, spanning different model scales and both conditional and unconditional settings. Semantic conditioning reduces generation gFID by up to 16% over a strong latents-only transformer baseline. Our findings show that semantic representations can improve image synthesis even after sampling is complete. The code is available at https://github.com/giorgospets/semantic-aware-decoder.",
+        "authors": [
+          "Giorgos Petsangourakis",
+          "Giorgos Sfikas",
+          "Ioannis Kakogeorgiou"
+        ],
+        "published": "2026-11-30T18:46:25Z",
+        "pdf_url": "https://arxiv.org/pdf/2611.41864v1",
+        "score": 0.6088
+      },
+      {
+        "arxiv_id": "2611.41903",
+        "title": "LoopCA: Joint Embodied 4D World Modeling with Looped Computation and Aligned Camera-Action Control",
+        "abstract": "Anticipating how actions and cameras reshape the observed world is central to embodied intelligence. Joint embodied 4D world models achieve this by predicting future appearance and 3D geometry, serving as learned simulators for policy training and data generation. Video diffusion Transformers have become the mainstream backbone for such models, but face two challenges in robotics. First, joint appearance-geometry generation increases both parameters and latency with depth, making deployment on robots costly. Second, generalized camera-action control remains challenging, as actions and cameras are heterogeneous modalities lacking unified alignment. We present LoopCA, a looped dual-stream diffusion Transformer for efficient and accurate 4D world modeling under generalized camera-action control. LoopCA jointly generates RGB videos and pointmaps through dual streams that share a backbone, using stop-gradient laterals to pass RGB context to geometry. A looped core with logical-depth-specific conditioning and multi-exit supervision reduces backbone parameters and enables adjustable inference depth for lower latency. We render camera parameters and robot motion onto a shared pixel grid as per-pixel Pl\u00fccker ray fields and Rendering-Aligned Action Fields (RAAFs), aligning camera and action conditions. On a camera-diverse RoboTwin benchmark, LoopCA achieves 27.91 dB PSNR and 3.67 cm 3D point error while reducing parameters by 35.7% relative to the non-looped baseline. Furthermore, two-loop inference reduces latency by 25.7% with only a 0.15 dB PSNR drop, and augmenting policies with LoopCA-generated views raises manipulation success by 61.8 percentage points. These results establish LoopCA as an efficient, accurate, and controllable 4D world model for robotics.",
+        "authors": [
+          "Shu Han",
+          "Bohan Li",
+          "Shuaiwei Wang",
+          "Gen Li",
+          "Hangyu Li",
+          "Yu Dong",
+          "Ji Wu",
+          "Hao Zhao",
+          "Xiaopeng Li"
+        ],
+        "published": "2026-11-30T18:59:29Z",
+        "pdf_url": "https://arxiv.org/pdf/2611.41903v1",
+        "score": 0.6084
+      },
+      {
+        "arxiv_id": "2611.41905",
+        "title": "Scaffold3D: SfM-Conditioned Pointmap Prediction for Multi-View 3D Reconstruction",
+        "abstract": "Feed-forward models make multi-view 3D reconstruction fast and robust, but their predictions often remain locally inaccurate and geometrically inconsistent across views. Structure-from-motion (SfM) offers a complementary geometric signal through camera poses and 3D points estimated by correspondence filtering and optimization. To propagate this globally consistent SfM scaffold into dense geometry, we introduce Scaffold3D, an SfM-conditioned reconstruction framework that injects image patch-aligned SfM point tokens into a pairwise feed-forward pointmap predictor. Our approach preserves image-token reasoning while using explicit SfM structure to condition dense prediction. Because Scaffold3D predicts pairwise pointmaps in local frames, we fuse them with global alignment and an SfM anchoring term. Scaffold3D achieves stronger overall performance than feed-forward reconstruction models, point-token propagation, depth-completion baselines, and recent geometry-conditioned models on standard benchmarks (ScanNet++, ETH3D, and Tanks&Temples) and out-of-domain MV-dVRK, and is competitive on 4D-DRESS. On standard benchmarks, gains over point-token propagation are especially clear in low- and no-overlap regions. Our pipeline, built around a two-view SfM-conditioned pointmap predictor, outperforms several off-the-shelf multi-view geometry-conditioned baselines. Together, these results establish SfM-scaffold conditioning as a practical interface between learned pointmap prediction and classical geometric optimization. Project page available at https://ethz-vlg.github.io/scaffold3d.",
+        "authors": [
+          "Frano Raji\u010d",
+          "Yutong Chen",
+          "Haofei Xu",
+          "Zador Pataki",
+          "Marc Pollefeys",
+          "Siyu Tang"
+        ],
+        "published": "2026-11-30T18:59:36Z",
+        "pdf_url": "https://arxiv.org/pdf/2611.41905v1",
+        "score": 0.5911
+      },
+      {
+        "arxiv_id": "2611.41870",
+        "title": "Train Once, Transfer Where? Better Alignment Does Not Mean Better Probe Transfer",
+        "abstract": "Linear probes on large language model activations are cheap monitors for safety, truthfulness, and prompt injection, but normally require retraining when models change. We ask whether a read-only probe trained on one model can transfer to another from unlabeled text. Across six models from four families (Qwen, Gemma, Llama 3.1, OLMo 3; 30 directed pairs), probes mapped via a 600-sentence SQuAD Orthogonal Procrustes rotation retain 95%-99% of matched native above-chance AUROC on input-property tasks (hh-rlhf, XSTest, MATH-500) and fold into a single dot product with zero extra VRAM. Transfer degrades on behavioral sycophancy (where counter-bias drops reflect label disagreement), 4K indirect injection, and adaptive evasion. Two findings stand out. First, a zero-hyperparameter mean-shift (difference-of-means) probe transferred best on all four mechanism tasks and matched or beat source-CV L2-logistic regression. Second, better alignment does not mean better transfer: whitened rotations hurt transfer at $N = 600$, and Ridge, Kernel Ridge, and MLPs beat even Scaled Procrustes in $R^2$ and cosine yet trail in transfer at every $N$ up to 20,000. Multi-source averaging closes 38%-46% of remaining non-ceiling gaps without target labels, and held-out in-domain XSTest calibration yields 4.8% false alarms at 82% unsafe recall.",
+        "authors": [
+          "Engin Deniz Alpman",
+          "H\u00fcseyin Oktay Altun"
+        ],
+        "published": "2026-11-30T18:48:34Z",
+        "pdf_url": "https://arxiv.org/pdf/2611.41870v1",
+        "score": 0.5849
+      },
+      {
+        "arxiv_id": "2611.41825",
+        "title": "General-purpose Medical Dense Prediction via Visual In-context Learning",
+        "abstract": "We explore how to make medical vision models generalizable across diverse tasks and scenarios by introducing a General-purpose Medical Dense Prediction (GMDP) task. Inspired by recent advances in in-context learning (ICL) from NLP, we propose a Generalist Registration-Aware In-context Learner (GRAIL), which leverages the spatial similarity of paired medical images to infer targets through visual context prompts. A Spatial Registration Transformer (SRT) is introduced to model the semantic deformation between images, enabling the transformation of context labels into the target. To establish a benchmark for GMDP evaluation, we also introduce Medical Generalist (MedGen), a comprehensive dataset covering five mainstream medical dense prediction tasks with over 77K labeled images, well-organized for developing GMDP algorithms. Extensive experiments demonstrate that our approach consistently surpasses existing baselines by large margins.",
+        "authors": [
+          "Yuntian Bo",
+          "Piotr Koniusz",
+          "Haofeng Zhang"
+        ],
+        "published": "2026-11-30T18:29:14Z",
+        "pdf_url": "https://arxiv.org/pdf/2611.41825v1",
+        "score": 0.5835
+      },
+      {
+        "arxiv_id": "2611.41906",
+        "title": "When and Why Muon Wins: A Complexity-Theoretic Separation from SGD",
+        "abstract": "Matrix-sign optimizers such as Muon show strong empirical gains in LLM pretraining, yet a theoretical explanation for their superiority over standard Stochastic Gradient Descent (SGD) remains elusive. A fundamental barrier is that under classical Euclidean smoothness and finite variance assumptions, SGD is already minimax optimal, leaving no room for any worst-case complexity improvement. We show that a strict complexity separation emerges once the optimization framework aligns with the matrix structure of neural network parameters. Specifically, we study smooth matrix optimization under the operator norm, measure stationarity via the nuclear norm, and bound the covariance of stochastic gradient noise by a positive semidefinite matrix $\u03a3^2$. Under this formulation, we establish matching upper and lower complexity bounds for Muon without explicit dimension factors. By contrast, we prove matching upper and lower bounds for both vanilla SGD and SGD with momentum (SGDM), showing that Euclidean updates inevitably suffer dimension penalties. In particular, SGD and SGDM incur an order-$m$ slowdown in the deterministic term and an order-$m\u03c7(\u03a3)$ slowdown in the stochastic term, where $m$ is the smaller matrix dimension and $\u03c7(\u03a3)=m\\|\u03a3\\|_F^2/\\|\u03a3\\|_*^2\\in[1,m]$ characterizes the spectral concentration of the gradient noise. Consequently, Muon achieves a provable complexity speedup over SGD and SGDM ranging from $\u0398(m)$ under isotropic noise to $\u0398(m^2)$ under spectrally concentrated noise. Extensive experiments across CNNs and LLMs up to 7B scale confirm that LLM layers exhibit strong spectral noise concentration, where Muon substantially accelerates pretraining, whereas CNN layers remain nearly isotropic, where the performance gap indeed vanishes. Together, we provide a rigorous theoretical and empirical characterization of when and why Muon outperforms SGD.",
+        "authors": [
+          "Hongyi Tao",
+          "Dingzhi Yu",
+          "Difan Zou",
+          "Lijun Zhang"
+        ],
+        "published": "2026-11-30T18:59:37Z",
+        "pdf_url": "https://arxiv.org/pdf/2611.41906v1",
+        "score": 0.5809
+      }
+    ]
   },
   "RL": {
-    "pulled": 0,
-    "retained": 0,
-    "papers": []
+    "pulled": 30,
+    "retained": 10,
+    "papers": [
+      {
+        "arxiv_id": "2611.41888",
+        "title": "The Emergence of Action Spaces in Reinforcement Learning",
+        "abstract": "In reinforcement learning, the form of the actions an agent can produce is usually specified before training. In this study, we developed YamRL, a general-purpose method for generating action spaces that learns through interaction with the environment which values to produce as actions. A recurrent neural network generates byte sequences, and a shared decoder converts them into values. The environment determines whether it can execute each value. We used the same YamRL configuration and the same reinforcement learning algorithm in three tasks that required an integer command, a two-component control signal, and a floating-point force, respectively. We trained on each task separately and solved all three tasks. These results show that a common initial mechanism can acquire effective actions of different types and dimensions through interaction with the environment.",
+        "authors": [
+          "Dengzhe Hou",
+          "Fangzhou Lin",
+          "Xueying Zhan",
+          "Kazunori D Yamada"
+        ],
+        "published": "2026-11-30T18:54:08Z",
+        "pdf_url": "https://arxiv.org/pdf/2611.41888v1",
+        "score": 0.6686
+      },
+      {
+        "arxiv_id": "2611.41862",
+        "title": "Sampler Replay: Train The Sampler Not The Trainer in Reinforcement Learning with Verifiable Rewards",
+        "abstract": "Train-inference mismatch is a well-known problem that degrades reinforcement learning with verifiable rewards (RLVR) performance. This problem is currently framed as training the trainer with samples coming from an imperfect version of itself: a sampler optimized to meet some efficiency criteria. Therefore, current RLVR algorithms are designed to account for the discrepancy in the trainer's gradient due to the sampler's off-policy rollouts. In this paper, we reframe the problem: we argue that RLVR should strive to \\emph{train the sampler}, since it is the sampler's performance at test time that we ultimately care about. Therefore, we view the trainer merely as a mechanism to get an approximation of the sampler's true gradient. We propose \\emph{Sampler Replay}, an algorithm that replays the sampler's hidden states, logits, and routing decisions in the trainer's forward pass to better approximate the sampler's gradient. Across tasks and model scales, we show that Sampler Replay stabilizes training under severe train-inference mismatch induced by quantization (weights, activations, KV cache), weight perturbation, and staleness, outperforming strong baselines. Furthermore, we show that Sampler Replay is a generalization of techniques that have been widely used in the literature to address TIM but that, so far, have been treated independently. Notably, we mathematically prove that Score Centering is a special case of Sampler Replay, where only the logits are replayed.",
+        "authors": [
+          "Milad Aghajohari",
+          "Kamran Chitsaz",
+          "Sarath Chandar",
+          "Alessandro Sordoni",
+          "Michael Noukhovitch",
+          "Aaron Courville"
+        ],
+        "published": "2026-11-30T18:45:22Z",
+        "pdf_url": "https://arxiv.org/pdf/2611.41862v1",
+        "score": 0.6318
+      },
+      {
+        "arxiv_id": "2611.41901",
+        "title": "EnvOpt: Closed-Loop Environment Optimization for Agent Post-Training",
+        "abstract": "Data-centric recursive self-improvement (RSI) seeks to improve a model by repeatedly turning its evolving behavior into new training data. For tool-using agents, sustaining this process is more difficult because the data are executable environments: each round must preserve a coherent and tight connection from observed behavior to training intent, executable realization, and realized learning outcomes. Our analysis finds that even a capable agent frequently loses this connection, showing an incomplete understanding of model behavior, unfaithful implementation of intended environments, and ineffective use of feedback across iterations. To address these challenges, we introduce \\method{}, a framework that organizes environment evolution around traceable training targets. It combines a traceable behavioral map to expose recurring patterns, iterative environment construction to faithfully realize training targets as executable environments, and target-conditioned context refinement to facilitate accumulated feedback utilization. This turns environment generation from a sequence of isolated attempts into a closed-loop data improvement process that adapts as the target model changes. Extensive experiments on $\u03c4^2$-Bench, BFCL-v4, and AppWorld show that \\method{} yields substantial improvements in the target model's performance, while the vanilla agent baseline shows no consistent improvement trend.",
+        "authors": [
+          "Zisu Huang",
+          "Zicong Zhang",
+          "Jingwen Xu",
+          "Rui Wang",
+          "Yifan Yang",
+          "Muzhao Tian",
+          "Xuemei Gao",
+          "Qi Dai",
+          "Bei Liu",
+          "Kai Qiu",
+          "Dongdong Chen",
+          "Xiaoqing Zheng",
+          "Chong Luo"
+        ],
+        "published": "2026-11-30T18:59:23Z",
+        "pdf_url": "https://arxiv.org/pdf/2611.41901v1",
+        "score": 0.6254
+      },
+      {
+        "arxiv_id": "2611.41794",
+        "title": "ASAP: Arbitrary-Step Safe Planning with MeanFlow and Control Barrier Functions",
+        "abstract": "Generative models have emerged as a powerful paradigm for data-driven robotic planning. Existing flow-matching planners typically rely on multi-step sampling and lack principled mechanisms for enforcing safety constraints at test time. Bridging these limitations is essential for real-world deployment, where planners must support both fast generation and formal safety guarantees. We propose Arbitrary-Step SAfe Planning (ASAP), a control-augmented MeanFlow framework for safe generation with any number of sampling steps, including one step. ASAP introduces a virtual control input governed by an affine barrier constraint that accounts for the sampling step size, yielding formal safety guarantees of generation for any number of steps. Without retraining, ASAP enforces unseen test-time constraints across navigation, locomotion, manipulation, and dexterous manipulation benchmarks, while planning at least 20x faster than safety-guaranteed baselines on navigation, locomotion, and manipulation, and 2x faster on dexterous manipulation. We further validate ASAP on a real-world robot handover task, where it maintains safety and high task performance under an obstacle, requiring only 0.04 s per plan and achieving over a 200x speedup over the safe baseline.",
+        "authors": [
+          "Tzu-Yuan Huang",
+          "Yi Yue",
+          "Dai-Jie Wu",
+          "Stefan Sosnowski",
+          "Shih-Hsin Wang",
+          "Kenneth Marino",
+          "Armin Lederer",
+          "Sandra Hirche"
+        ],
+        "published": "2026-11-30T18:19:41Z",
+        "pdf_url": "https://arxiv.org/pdf/2611.41794v1",
+        "score": 0.6251
+      },
+      {
+        "arxiv_id": "2611.41908",
+        "title": "RoboPSer: Reliable and Diverse Robotic Pen Spinning via Guided Model-to-Policy Refinement",
+        "abstract": "Simulation-trained policies can fail entirely on real robots when dexterous manipulation requires precisely timed forces and contact transitions, even after actuator, delay, and contact calibration. We present a three-stage framework that advances such policies from zero success to reliable execution across ten pen-spinning tasks spanning rapid motion, changing frictional contacts, and geometrically constrained finger gaiting. The framework uses real-world experience to improve both the training simulator and the deployed controller. Offline human guidance and coarse-physics-guided analysis identify targeted corrections, which we optimize through physical trials to establish initial success. The resulting trajectories support learning a hybrid simulator with shared per-contact neural compensation, reducing contact-model mismatch and enabling policy refinement in simulation. The refined controller provides a stronger high-frequency feedback base, while its rollouts define a structured action representation for learning coordinated residual sequences through real-world reinforcement learning. This enables direct real-world optimization without further dynamics-model refinement. Across six dynamic and four slower tasks on two hand embodiments, mean success rises from 0% to 98% over 50 trials per task (all $\\geq 90\\%$, nine $\\geq 96\\%$, six 100%). Sustained rotation exceeds 20 minutes on selected tasks and 30 minutes ($268\u03c0$ radians) beyond pen spinning. Selected policies partially generalize zero-shot to new objects; 250-500 additional real-world rollouts yield 96-100% success on seven variants and 16+ minutes of continuous rotation on an eighth. These results suggest a practical sim-to-real path from zero success under direct transfer to reliable real-world execution of challenging, dynamic, contact-sensitive dexterous skills. Website: https://robopser.pages.dev/",
+        "authors": [
+          "Xueyi Liu",
+          "Haozhe Cui",
+          "Xizhe Feng",
+          "He Wang",
+          "Li Yi"
+        ],
+        "published": "2026-11-30T18:59:48Z",
+        "pdf_url": "https://arxiv.org/pdf/2611.41908v1",
+        "score": 0.6244
+      },
+      {
+        "arxiv_id": "2611.41827",
+        "title": "Reciprocal World Models: Mutual Refinement of Planning and Imagination",
+        "abstract": "World models support decision-making by predicting the consequences of actions. In sequential action-then-observation generation, however, the action remains fixed as its imagined outcome unfolds, preventing emerging visual evidence from revising that decision. To address this, we introduce the Reciprocal World Model (RecWM), which enables planning and imagination to refine each other within a rollout step. RecWM jointly generates reasoning, actions, and observations through masked discrete diffusion. To support reciprocal refinement, two-stage training first develops action-conditioned observation prediction and action inference from visual context, then learns joint generation. At inference, Reciprocal Decoding (RecD) brings these capabilities together to reassess committed actions and visual tokens under modified masks, selectively re-masking unsupported predictions for regeneration. Experiments on instruction-guided world modeling across grid-based gaming and egocentric navigation show improvements in planning, visual prediction, action-observation consistency, and reasoning grounding. Adding reciprocal checks to joint decoding raises average planning success from 70.9% to 79.1% and reduces final-frame DreamSim from 0.155 to 0.130. A paired step-level analysis further shows that triggered revisions yield a net improvement in action-observation consistency.",
+        "authors": [
+          "Yifei Dong",
+          "Fengyi Wu",
+          "Yetong Sha",
+          "Lingdong Kong",
+          "Wei Chow",
+          "Qi Dai",
+          "Jiachen Li",
+          "Karen Leung",
+          "Zhi-Qi Cheng"
+        ],
+        "published": "2026-11-30T18:30:56Z",
+        "pdf_url": "https://arxiv.org/pdf/2611.41827v1",
+        "score": 0.6014
+      },
+      {
+        "arxiv_id": "2611.41887",
+        "title": "Computational Complexity of Data-Driven Configuration for Integer Programming, Clustering, and Learning Algorithms",
+        "abstract": "Data-driven algorithm design selects configurations for application-specific inputs, but computing an empirically optimal configuration can itself be difficult. We study this problem for integer programming, clustering, and learning algorithms. For one rank-one Chv\u00e1tal-Gomory cut, choosing shared multipliers across integer programs is NP-complete and exhibits constant-additive approximation hardness. Choosing a power-mean linkage exponent that realizes a prescribed root split (target 2-cluster) is NP-hard. Tuning one scalar Lasso penalty to achieve zero standard squared validation error on a compact interval bounded away from zero is NP-complete. We establish NP-hardness of constant-step-size gradient-descent ERM on piecewise-quadratic objectives and statistical capacity lower bounds for step sizes, schedules, and initialization. We complement our worst-case hardness results with some positive results under smoothed analysis. Independent Gaussian design perturbations yield polynomial expected Lasso path length, we obtain sharper bounds than Li and Singer. In power-mean linkage clustering, independent bounded-density distances yield polynomial expected number of distinct cluster trees and oracle-efficient ERM. Conversely, an enhanced aggregated-CG construction remains hard under independently perturbed nonzero coefficients.",
+        "authors": [
+          "Dravyansh Sharma"
+        ],
+        "published": "2026-11-30T18:53:45Z",
+        "pdf_url": "https://arxiv.org/pdf/2611.41887v1",
+        "score": 0.5873
+      },
+      {
+        "arxiv_id": "2611.41809",
+        "title": "FormalGen: Agentic formalization and verification of physical mechanisms for compositional design",
+        "abstract": "Artificial intelligence (AI) is undergoing a transition from open-ended to formal mathematical reasoning. Can a similar transition be achieved in the physical sciences, where discovery also requires constructing, composing and testing representations of physical reality? Here we introduce FormalGen, a multi-agent framework that brings this paradigm to physics-driven design, applied to multiscale materials. Agents formalize published mechanisms as category-theoretic models, propose mutations with genetic operators, and use Lean to check behavioral claims before finite-element testing. In one mutation, agents couple sunflower phototropism to bamboo graded-wall mechanics through bending-induced fiber reorientation. The model predicts a 2.46-fold increase in flexural rigidity, and simulations yield 2.45-fold between prescribed orientations. Ranking by interface and domain compatibility finds 100 verified connections with 97% fewer candidates than connectivity-based ranking. From 8 to 32 mechanisms, proofs of individual laws increase fourfold while two-mechanism chains certified by proof reuse increase 27-fold, a basis for cumulative discovery.",
+        "authors": [
+          "Lee Marom",
+          "Markus J. Buehler"
+        ],
+        "published": "2026-11-30T18:24:26Z",
+        "pdf_url": "https://arxiv.org/pdf/2611.41809v1",
+        "score": 0.584
+      },
+      {
+        "arxiv_id": "2611.41836",
+        "title": "In Search of Machine Normativity: Towards an Approach to Study Normativity in Large Language Models",
+        "abstract": "As large language models (LLMs) and other AI systems are integrated into institutions, their individual behaviour no longer explains what they do collectively, whether political bots influence elections or pricing algorithms tacitly collude. Norms are a key ingredient for understanding and steering the emergent behaviour of AI and human-AI collectives, but existing definitions are poorly suited to the task. As Westra et al. (2024) argue for animals, prevailing definitions presuppose a human norm psychology, including shared intentionality and advanced belief attribution. Applied to AI, this framing restricts the search to norms produced by human-like cognition and misses norm-like processes that arise through different means. We propose a cognition-agnostic, behavioural definition that looks for norms in group-level regularities rather than individual psychological capacities. Following comparative work, a regularity is normative only if it is socially maintained; we operationalise social maintenance as three measurable properties: minimal social interaction (information flow), a stake, and the means to affect that stake. We add a multiple-equilibria criterion, under which different communities under similar conditions can converge on different stable regularities; this captures the arbitrariness characteristic of norms. The definition yields three tests that can be run on any multi-agent system. We apply them to two LLM case studies and argue that current research either seeks human-like psychology in LLMs or loads stakes into agents explicitly, and so cannot reveal the stakes LLMs bring with them. We propose a two-step approach that first detects normative regularities behaviourally and then investigates the mechanisms behind them, including emulated stakes inherited through training.",
+        "authors": [
+          "Stavros Anangou",
+          "Christoph Salge"
+        ],
+        "published": "2026-11-30T18:34:57Z",
+        "pdf_url": "https://arxiv.org/pdf/2611.41836v1",
+        "score": 0.5838
+      },
+      {
+        "arxiv_id": "2611.41871",
+        "title": "Perception Before Simulation: Sketch-Based Generation of Multibody Simulation Code With Vision Language Models",
+        "abstract": "Large language models (LLMs) can generate multibody simulation models from textual descriptions, but for complex mechanical systems these descriptions become lengthy and error-prone, whereas a sketch conveys the same mechanical system compactly. This study investigates whether Vision Language Models (VLMs) can generate physically correct multibody simulation code directly from sketches of mechanical models. In an automated closed-loop benchmark, 23 parameterized mechanical models are rendered as annotated sketches, and every generated simulation model is verified against ground truth by executability, graph isomorphism, and parameter and trajectory agreement. Across 12 open-weight VLMs, a two-stage pipeline that first extracts a code-agnostic intermediate representation of the sketched mechanical model doubles the success rate of simulation code generation compared to direct code generation by the VLM (48.0% vs. 23.9%). With code generation held fixed by a single coder LLM, so that only perception varies, replacing the textual description with a sketch lowers success from 94.8% to 48.0%, and to 78.2% when the textual description accompanies the sketch. An ablation attributes the gain to pre-selecting the element types shown in the sketch. Error classification and robustness tests to scaling and rotation locate the remaining failures in reading the drawing rather than in code generation. The pipeline transfers to hand-drawn sketches. Turning an engineer's sketch directly into a verified dynamic simulation opens a route to automating model creation in computational mechanics.",
+        "authors": [
+          "Tobias M\u00f6ltner",
+          "Peter Manzl",
+          "Sebastian Weyrer",
+          "Michael Pieber"
+        ],
+        "published": "2026-11-30T18:48:37Z",
+        "pdf_url": "https://arxiv.org/pdf/2611.41871v1",
+        "score": 0.5627
+      }
+    ]
   },
   "Robotics": {
-    "pulled": 0,
-    "retained": 0,
-    "papers": []
+    "pulled": 30,
+    "retained": 10,
+    "papers": [
+      {
+        "arxiv_id": "2611.41707",
+        "title": "Land-Water Co-Simulation of an Amphibious Quadruped Leg: Joint Loads, Speed Effects and Hydrodynamic Sensitivity",
+        "abstract": "Legged robots that walk on the seabed and cross the shoreline must work with joint actuators sized for both media, yet the loads a leg meets in water and on land are rarely compared under identical conditions. This paper presents a simulation framework in which the same three-joint quadruped leg, with the same leg trajectory and joint controller, is run on land in Gazebo and in still water in Stonefish, with buoyancy, pressure drag, skin friction and added mass applied to every link. Because the leg is almost neutrally buoyant, water removes the gravity load that dominates on land: at 0.20 m/s the RMS knee torque falls from 0.26 to 0.08 N m while the joint motion is unchanged. The water loads, however, are dynamic and increase with speed. In a sweep from 0.10 to 0.30 m/s, the RMS hip-flexion torque in water rises from 0.06 to 0.41 N m and exceeds the land value above 0.23 m/s; above 0.25 m/s, walking in water requires 40% more joint work than on land at 0.30 m/s. The peak torque, in contrast, remains set by land at every speed. The added-mass force is the largest hydrodynamic force on the shank at all speeds. The simulated water torques lie between two Morison strip-theory estimates and follow their shape and speed scaling, and a sensitivity study shows that the added mass controls the result, not the drag coefficient. The findings in this research paper show that actuators sized for land suffice in water up to about 0.23 m/s, above which their continuous rating must be increased, and identify the added mass of the thin-walled links as the next quantity to measure in the planned hardware tests.",
+        "authors": [
+          "Akash Kumar",
+          "Jagadeesh Kadiyam"
+        ],
+        "published": "2026-11-30T17:36:42Z",
+        "pdf_url": "https://arxiv.org/pdf/2611.41707v1",
+        "score": 0.652
+      },
+      {
+        "arxiv_id": "2611.41771",
+        "title": "Terrain-Grounded Imagination: A Recipe for Training Perceptive Legged Locomotion through a World Model",
+        "abstract": "Model-free reinforcement learning for perceptive legged locomotion queries the simulator up to billions of times to calculate state transitions at every time step. A world model is a learned, differentiable transition function that requires fewer simulator steps to learn, and model-based reinforcement learning uses it to reduce collection time. Typically, such a model would also have to predict the environment that the robot walks on and the resulting perceptive inputs for the policy. However, the terrain is generated before training and is therefore already known in simulation. We present terrain-grounded imagination (TGI), in which the world model only learns how the robot responds to a pre-generated terrain, and rewards, terminations, and robot perception are computed from differentiable queries of the terrain geometry. New terrain or perception changes the query rather than what the world model learns. Policies are trained on 3D terrains that require contact-rich locomotion for climbing, and we demonstrate using 3D perception to pass under overhangs. A world model that predicts the contact force on every body of the robot also makes rewards on contact forces available in imagination, and cutting the gradient at terrain edges reduces falls. Compared to training in simulation with proximal policy optimization (PPO), TGI policies match or exceed its success rate, with more falls for the humanoid. Training for the same number of iterations takes 6.1x less time for humanoid locomotion on 2.5D terrain and 4.9x less time for contact-rich quadruped locomotion, for which PPO uses default settings.",
+        "authors": [
+          "Matthias Heyrman",
+          "Marco Hutter"
+        ],
+        "published": "2026-11-30T18:09:18Z",
+        "pdf_url": "https://arxiv.org/pdf/2611.41771v1",
+        "score": 0.6345
+      },
+      {
+        "arxiv_id": "2611.41776",
+        "title": "Proprioceptive State Estimation for Lower-Limb Exoskeleton via Factor Graphs",
+        "abstract": "Accurate state estimation for exoskeletons is challenging due to significant load-induced mechanical deformations, multiple sensor modalities, and unpredictable contact slippage. Compared to traditional filtering techniques which suffer from marginalization and linearization errors, and purely data-driven methods which lack formal safety guarantees, factor graphs offer a robust alternative by framing estimation as a nonlinear smoothing problem. In this work, we propose a factor-graph-based state estimator for the Atalante exoskeleton that fuses measurements from twelve joint encoders, five inertial measurement units (IMUs), and eight vertical force sensors. To account for unmodeled structural bending and foot slippage, we introduce a probabilistic contact formulation that dynamically adjusts factor covariances using real-time force telemetry. Experimental validation during dynamic walking, benchmarked against motion capture ground truth, demonstrates that the proposed estimator provides accurate estimates of robot's pose in a world frame, outperforming naive EKF approaches.",
+        "authors": [
+          "Vladyslav Havriutkin",
+          "Fabio Elnecave Xavier",
+          "Marine Petriaux",
+          "Frank Dellaert",
+          "Maegan Tucker"
+        ],
+        "published": "2026-11-30T18:11:51Z",
+        "pdf_url": "https://arxiv.org/pdf/2611.41776v1",
+        "score": 0.6316
+      },
+      {
+        "arxiv_id": "2611.41600",
+        "title": "FlowStride: Few-Step Flow Matching Policies for Distilling Multi-Gait Humanoid Locomotion",
+        "abstract": "Humanoid robots often come with several locomotion controllers, and distilling them offline into a single policy is attractive. The pooled data are multimodal, however, because different experts respond to the same observation with different gaits. Diffusion policies can represent this multimodality, but they need tens of sequential network evaluations per control step, and their stochastic sampling can switch gaits from one step to the next. We present FlowStride, a conditional flow-matching policy for bipedal locomotion that maps a proprioceptive history to short chunks of joint-position targets with a few Euler steps of a deterministic ODE. Its velocity field is parameterised through a denoiser, and a warm-started receding-horizon variant reuses the shifted previous chunk. We prove three properties. A single cold-start Euler step collapses to behaviour cloning. With fixed noise the policy is a Lipschitz feedback law, whereas fresh-noise samplers have an action-jitter floor. The distributional error of warm-starting is bounded in Wasserstein distance. We evaluate on a multi-gait distillation task on the Unitree G1 in MuJoCo, in which a fast and a slow gait expert are pooled into 500,000 offline samples without the signal that distinguishes them. With four network evaluations(14.6x fewer floating-point operations than a 60-step DDPM policy), FlowStride walks in all flat-ground episodes, including at held-out and extrapolated speeds. It tracks velocity best among the learned policies, reproduces both gaits, and switches gait 3.1x less often within an episode than DDPM. Behaviour cloning falls in 18% of the episodes and collapses mostly onto one gait. Under severe unseen perturbations, all distilled policies fail where the experts partially succeed, a limitation we analyse.",
+        "authors": [
+          "Savio Williams",
+          "Siddhanth Ramesh",
+          "Daan Visser"
+        ],
+        "published": "2026-11-30T16:45:15Z",
+        "pdf_url": "https://arxiv.org/pdf/2611.41600v1",
+        "score": 0.6246
+      },
+      {
+        "arxiv_id": "2611.41697",
+        "title": "WB-RSI: Recursive Self-Improvement for Humanoid Whole-Body Manipulation through World-Model Planning and Active Perception",
+        "abstract": "Humanoid robots deployed for whole-body manipulation should improve from their own experience rather than wait for offline retraining. Achieving such recursive self-improvement (RSI) on humanoids requires accumulating and reusing verified experience across deployments, anticipating the physical consequences of whole-body actions before committing to them, and actively acquiring missing observations before contact. We present \\textbf{WB-RSI}, an agentic self-evolving framework for humanoid loco-manipulation built around an evolving agentic harness that unifies experience memory, reusable skills, world-model planning, and active perception. During execution, an agentic orchestrator schedules skill reuse, predictive planning, active observation, and failure recovery over a shared whole-body command interface; between deployment rounds, verified successes, recoveries, and failure guards consolidate into memory and skills without updating model weights. World-model planning forecasts visual outcomes to select effective actions locally and offload routine foundation-model queries, while active perception coordinates body motions to bring initially unseen targets into view and verify task geometry before acting. In simulation, WB-RSI continually improves across deployment rounds, substantially boosting task completion while cutting foundation-model calls and token costs. On a physical Unitree G1 humanoid, WB-RSI achieves 90\\% mean success across five whole-body loco-manipulation tasks, outperforming leading VLA, WAM, and agentic baselines.",
+        "authors": [
+          "Yutian Zhang",
+          "Siyuan Ma",
+          "Runhan Huang",
+          "Hanyu Zhu",
+          "Yudong Gao",
+          "Boshi Zhang",
+          "Fenghua Zhang",
+          "Yuhang Ming",
+          "Haozhen Chi",
+          "Dibo Hou",
+          "Xiaojin Huang",
+          "Qiaojun Yu"
+        ],
+        "published": "2026-11-30T17:32:10Z",
+        "pdf_url": "https://arxiv.org/pdf/2611.41697v1",
+        "score": 0.6244
+      },
+      {
+        "arxiv_id": "2611.41794",
+        "title": "ASAP: Arbitrary-Step Safe Planning with MeanFlow and Control Barrier Functions",
+        "abstract": "Generative models have emerged as a powerful paradigm for data-driven robotic planning. Existing flow-matching planners typically rely on multi-step sampling and lack principled mechanisms for enforcing safety constraints at test time. Bridging these limitations is essential for real-world deployment, where planners must support both fast generation and formal safety guarantees. We propose Arbitrary-Step SAfe Planning (ASAP), a control-augmented MeanFlow framework for safe generation with any number of sampling steps, including one step. ASAP introduces a virtual control input governed by an affine barrier constraint that accounts for the sampling step size, yielding formal safety guarantees of generation for any number of steps. Without retraining, ASAP enforces unseen test-time constraints across navigation, locomotion, manipulation, and dexterous manipulation benchmarks, while planning at least 20x faster than safety-guaranteed baselines on navigation, locomotion, and manipulation, and 2x faster on dexterous manipulation. We further validate ASAP on a real-world robot handover task, where it maintains safety and high task performance under an obstacle, requiring only 0.04 s per plan and achieving over a 200x speedup over the safe baseline.",
+        "authors": [
+          "Tzu-Yuan Huang",
+          "Yi Yue",
+          "Dai-Jie Wu",
+          "Stefan Sosnowski",
+          "Shih-Hsin Wang",
+          "Kenneth Marino",
+          "Armin Lederer",
+          "Sandra Hirche"
+        ],
+        "published": "2026-11-30T18:19:41Z",
+        "pdf_url": "https://arxiv.org/pdf/2611.41794v1",
+        "score": 0.6205
+      },
+      {
+        "arxiv_id": "2611.41846",
+        "title": "Harness$^2$: Building Robotic Harnesses with a VLM Harness for Fine-Grained Manipulation",
+        "abstract": "Robot agents built on vision-language models (VLMs) now lead general manipulation benchmarks, yet they still fail at fine-grained manipulation, where success depends on millimeter alignment and stable contact. These agents improve by rewriting prompts, programs, and skill libraries around fixed models and generic tools, but what fine-grained tasks lack cannot be written: perception precise to the millimeter, and control fast and reliable enough for contact. These capabilities must be trained, and training them for each task is still human engineering. We present Harness$^2$, in which a coding agent takes over this engineering. In simulation, the agent builds the harness that a VLM deploys: it trains a visuomotor skill for each stage of the task that the VLM cannot control, and a visual localizer for each stage that it cannot perceive precisely. The skills learn from experts trained with reinforcement learning, and the agent is used off the shelf with a method note that is the same for every task. On eight fine-grained RoboDojo tasks, Harness$^2$ raises average success to 69.0% from 38.5% for the best previous performance per task; on a real dual-arm robot, without real-robot demonstrations, it outperforms a VLA trained on 100 real demonstrations per task on both insertion tasks.",
+        "authors": [
+          "Zekai Li",
+          "Jiayi Yu",
+          "Jinlu Zhang",
+          "Leyao Wei",
+          "Xinze Liu",
+          "Zekun Qi",
+          "Yuxuan Wan",
+          "Luyang Niu",
+          "Sikai Liang",
+          "Ruixi Yu",
+          "Xuchuan Chen",
+          "Zhuo Cao",
+          "Dairu Liu",
+          "Yintianrun Zhang",
+          "YingSheng Zhang",
+          "He Wang",
+          "Yizhou Wang",
+          "Li Yi"
+        ],
+        "published": "2026-11-30T18:39:03Z",
+        "pdf_url": "https://arxiv.org/pdf/2611.41846v1",
+        "score": 0.6134
+      },
+      {
+        "arxiv_id": "2611.41702",
+        "title": "Which Configuration Can Do the Job? Certified Capability Prediction for Modular Robots That Split and Merge",
+        "abstract": "A modular robot team that splits and merges must know, before it reconfigures, which of its possible configurations can do a job. This is hard for two reasons. Docking hides weak modules, because healthy neighbours carry them, and a merge with another team creates a configuration that has never been driven. We introduce certified capability prediction: from one 12-s test drive of the current assembly, give a lower bound on how well every possible child or merge can move in each direction. A statistical guarantee limits the chance of certifying a configuration for a job it cannot do (an unsafe commitment). We show that the test drive observes only some of these answers; the rest are extrapolated through a model of the motors, and are only as right as that model. The certificate combines a learned estimator of each module's state, a physics simulation of each candidate and one calibrated safety margin. In a pre-registered simulation study with mecanum-wheeled modules, only 0.95% of test episodes contained an unsafe commitment, against a 10% limit. At each method's own bound, our certificate certified 72.8% of capable faulty modules left alone after a split, against 51.8% for the best prior method, with fewer unsafe commitments. A compositional version certified 90.8% of capable merges of modules never docked together.",
+        "authors": [
+          "Liam Bray",
+          "Nicholas Cheng"
+        ],
+        "published": "2026-11-30T17:35:02Z",
+        "pdf_url": "https://arxiv.org/pdf/2611.41702v1",
+        "score": 0.6114
+      },
+      {
+        "arxiv_id": "2611.41721",
+        "title": "Checkerboard No More: Camera Self-Calibration from Robot Kinematics",
+        "abstract": "Robot-to-camera calibration is a prerequisite for relating what a robot sees to how it acts in 3D, yet it still largely relies on a manual checkerboard procedure that cannot be applied to recorded data. We present Hand-Eye Calibration from Kinematics (HECK), a calibration method that requires only depth images, joint configurations, and the robot model. HECK renders the robot model under candidate transforms and compares the result with the observed depth using networks trained entirely in simulation. Because the transform stays fixed while the shape of the robot changes with every configuration, HECK verifies the candidates across the configurations that the robot visits, and a policy trained with reinforcement learning selects informative configurations when the robot is free to move. Without any real training data, HECK attains a median error below 2 cm on three real-world settings with different depth sensors and raises the AUC by 8 to 29 points over the strongest RGB-based estimator of each setting. On a real robot, under the same observation budget, it brings 76% of 25 camera placements below 2 cm of error, compared with 40% for a checkerboard routine.",
+        "authors": [
+          "Yingjia Zhang",
+          "Meryl Zhang",
+          "Yunhao Cao",
+          "Yu Xiang",
+          "Kuan Fang"
+        ],
+        "published": "2026-11-30T17:42:36Z",
+        "pdf_url": "https://arxiv.org/pdf/2611.41721v1",
+        "score": 0.6027
+      },
+      {
+        "arxiv_id": "2611.41643",
+        "title": "HoloMotion-2 Technical Report",
+        "abstract": "Achieving general purpose humanoid control requires moving beyond rigid, single format tracking interfaces to serve diverse upstream systems, from teleoperators and motion planners to high level embodied agents. This calls for a universal wholebody controller capable of executing any command spanning spatially and temporally sparse pose targets, task level goals, and ultimately multimodal instructions such as natural language. However, mapping such under-specified commands to physically viable whole body motion is severely under constrained and multimodal. Toward this vision, we present HoloMotion2, a generative behavior foundation model trained in two stages. First, we train a sparse prior and latent routed Mixture of Experts (MoE) state action flow policy via behavior cloning and DAgger, distilling dense demonstrations to handle spatial and temporally sparse commands. Second, we perform physical post training via closed loop RL with a differentiable world model, eliminating sample likelihood estimation by back propagating multistep reward gradients directly through the learned dynamics and the flow solver. As a result, a single controller seamlessly executes both dense motion sequences and sparse task commands. Across major general motion tracking benchmarks, including HumanTracker and MotionChallenge, world model optimization improves tracking success by over 50% over supervised imitation and achieves state of the art performance over published baselines. Real-world deployments on Unitree G1 across diverse downstream tasks further demonstrate its physical robustness and generalization. Our code and model will be released soon.",
+        "authors": [
+          "Liu Liu",
+          "Xihan Ma",
+          "Lulu Cao",
+          "Xuyuan Miao",
+          "Bo Zhang",
+          "Zhengchen Wu",
+          "Min Du",
+          "Kaihui Wang",
+          "Yucheng Wang",
+          "Zhizhong Su"
+        ],
+        "published": "2026-11-30T17:05:10Z",
+        "pdf_url": "https://arxiv.org/pdf/2611.41643v1",
+        "score": 0.6024
+      }
+    ]
   },
   "Radiotherapy": {
-    "pulled": 0,
-    "retained": 0,
-    "papers": []
+    "pulled": 5,
+    "retained": 5,
+    "papers": [
+      {
+        "arxiv_id": "2611.41654",
+        "title": "An open-source treatment planning system for preclinical and clinical electron ultra-high dose rate radiotherapy",
+        "abstract": "We developed an open-source treatment planning system (TPS) for electron ultra-high dose rate (UHDR) radiotherapy on a clinical linear accelerator (linac) and evaluated its planning-to-delivery workflow in mouse and anthropomorphic head phantoms. FLASH TPS is a Python application that integrates CT import, contouring and target selection, beam's-eye-view collimator design, Monte Carlo (MC) dose calculation, reference-point normalization, and plan evaluation in a single workflow. The MC beam model represents a clinical linac in UHDR configuration with a reusable phase space scored below the treatment head. Simulated depth-dose curves and lateral profiles were validated against EBT-XD film measurements in solid water using local gamma analysis. Two end-to-end tests were performed: an anatomically realistic mouse phantom irradiated through a TPS-designed bilateral-lung collimator, and an anthropomorphic RANDO head phantom with bolus irradiated through a nose-conformal collimator. Beam validation in solid water local gamma passing rates pooled over seven depths were 97.6%, 99.4%, and 99.8% at 2%/2 mm, 3%/3 mm, and 4%/4 mm. Passing rates were 95.5% at 1%/1 mm and 100% at 2%/2 mm for the lung plan, and 98.5% at 2%/2 mm and 100% at 3%/3 mm for the nose plan. Film-measured doses were 21.9 Gy for the mouse plan (22 Gy prescribed to the planned target volume cross-section at the film plane) and 15.2 Gy for the head plan (15 Gy prescribed to the 90% isodose). The planned fraction of target volume irradiated above 40 Gy/s was 93.9% for the lung target and 99.9% for the nose target. FLASH TPS enables accurate electron FLASH planning on a clinical linac and provides an open-source platform for preclinical studies and future clinical translation.",
+        "authors": [
+          "Dixin Chen",
+          "Joseph B. Schulz",
+          "Angela Corvino",
+          "Hamza Salman",
+          "Zi Yang",
+          "Stavros Melemenidis",
+          "Lawrie B. Skinner",
+          "Billy W. Loo",
+          "M. Ramish Ashraf"
+        ],
+        "published": "2026-11-30T17:12:07Z",
+        "pdf_url": "https://arxiv.org/pdf/2611.41654v1",
+        "score": 0.7093
+      },
+      {
+        "arxiv_id": "2611.41590",
+        "title": "ORCHID: A Semantic Extension of mCODE for Radiomics and Dosiomics in Radiotherapy",
+        "abstract": "This project aimed to develop ORCHID (Ontology for Radiomics, Health, and Imaging Data), an ontology built based on the Minimal Common Oncology Data Elements (mCODE(R)) framework and designed to support the standardized semantic representation of clinical oncology data alongside medical imaging, radiomics, and dosiomics, with particular emphasis on data elements relevant to quantitative imaging and radiotherapy research. We first identified essential data elements for medical imaging, radiomics, and dosiomics and used them to propose a possible mCODE extension linking these data to patients' EHRs. A literature review identified key parameters affecting radiomics feature extraction and reproducibility. Next, we developed our ontology following the five stages of METHONTOLOGY: domain specification, ontology reuse, conceptualization, implementation, and evaluation. We built our ontology using the software Prot\u00e9g\u00e9, and evaluated logical consistency and quality assurance using the HermiT reasoner and ROBOT (a command-line tool for ontology development), respectively. Finally, we created ten random instances with clinical information taken from mCODE-based Synthea Synthetic Data, and queried the data using SPARQL to verify successful information retrieval. The resulting ontology, ORCHID, extends the mCODE framework with 99 data elements in medical imaging, radiomics, and dosiomics. When combined with imported ontologies, our ontology comprises 152,130 classes, 353 object properties, 47 data properties (including OWL built-in defaults), and 216,754 logical axioms. Concepts were reused from established biomedical and oncology ontologies. No logical inconsistencies were found. This study delivers an ontology compatible with mCODE and established oncology ontologies, which offers a foundation for interoperable and scalable oncology data research, data sharing, and analysis.",
+        "authors": [
+          "Odette Rios-Ibacache",
+          "Gaetan Butault",
+          "Amal Zouaq",
+          "John Kildea"
+        ],
+        "published": "2026-11-30T16:42:21Z",
+        "pdf_url": "https://arxiv.org/pdf/2611.41590v1",
+        "score": 0.6171
+      },
+      {
+        "arxiv_id": "2611.39139",
+        "title": "MedGeomBench-Core: Source-referenced regression testing of quantitative and spatial fidelity in medical image conversion",
+        "abstract": "Background: Medical image conversion can preserve arrays while changing their physical positions. We developed a source-referenced regression workflow with explicit quantitative and spatial preservation criteria. Methods: Eight retrospectively selected synthetic geometries (40 DICOM files) were reused in native-transport (72 attempts), array-interface (64 conversions), and reindexing (80 comparisons) panels. SimpleITK 2.5.8, VTK 9.6.2, and ImageIO 2.37.3 were assessed using exact represented-value equality and a maximum coordinate-component difference of $10^{-6}$ mm. Verification included separate scalar calculations, complete reruns, and installed-package execution. Seven thresholds were examined post hoc. Results: Native transport returned 52 quantity-exact arrays: 29 met the spatial criterion and 23 did not; 20 attempts were rejected. All 64 array-interface conversions preserved numerical arrays, but only 22 preserved geometry. All 32 plain-array conversions changed geometry without conversion diagnostics. Forty reindexing comparisons preserved complete physical samples, including 32 legitimate reorders that changed indexing. At 0.001 mm, diagnostic-silent discrepancies decreased from seven to zero for native transport and from 34 to 32 for array conversion. Installed-package reruns reproduced 660 arrays and 186 structured reports. Conclusions: Numerical equality, diagnostic silence, and preservation of index geometry are not interchangeable. This workflow provides bounded regression checks; existing methods matched the applicable reference decisions. Algorithmic superiority, clinical validity, and independent external reproducibility were not established.",
+        "authors": [
+          "Yuntao Wang"
+        ],
+        "published": "2026-11-28T22:46:47Z",
+        "pdf_url": "https://arxiv.org/pdf/2611.39139v1",
+        "score": 0.6124
+      },
+      {
+        "arxiv_id": "2611.41135",
+        "title": "A Comparative Study of Antennas for Microwave Intracranial Haemorrhage Detection Based on Power Flow and Sensitivity Metrics",
+        "abstract": "Microwave diagnostics has shown promise for applications such as intracranial haemorrhage detection, but system performance is often limited by multipath interference caused by electromagnetic energy propagating around, rather than through, the target tissue. Existing antenna evaluation methods based primarily on S-parameters provide limited information about this phenomenon. This work introduces the Power Flow Ratio (PFR), a simulation-based metric that quantifies the proportion of transmitted power passing through the target volume relative to the total transmitted power. Four antennas intended for microwave stroke diagnostics were investigated: a monopole antenna with lossy gel backing, an open ridged-waveguide antenna, a dielectric rod antenna, and a dielectric-loaded Vivaldi antenna. The antennas were assessed using simulations and measurements of reflection and transmission coefficients, transmitted power, PFR, and sensitivity to haemorrhage-induced perturbations. The results demonstrate that PFR provides information complementary to conventional antenna metrics and offers an indirect measure of the potential susceptibility to external propagation and multipath interference. Among the evaluated designs, the open ridged-waveguide antenna exhibited the most favourable overall performance for intracranial haemorrhage detection.",
+        "authors": [
+          "August Ekman",
+          "Mikael Persson",
+          "Andreas Fhager"
+        ],
+        "published": "2026-11-30T13:09:05Z",
+        "pdf_url": "https://arxiv.org/pdf/2611.41135v1",
+        "score": 0.5876
+      },
+      {
+        "arxiv_id": "2611.40192",
+        "title": "Deep Image Prior for Ill-Posed CT Reconstruction With Case-Specific and Patch-Group Priors",
+        "abstract": "Background: Deep image prior (DIP) enables computed tomography (CT) reconstruction without offline training but is sensitive to network input and incomplete measurements. DIP may retain artifacts from reference-image inputs. Purpose: To develop prior-information-enhanced DIP (PIE-DIP) for sparse-view and limited-angle CT using measurement-derived structure and selective local reference information. Methods: PIE-DIP constructs a case-specific input from measured projections, combining the linear prior of back-projection with DIP's nonlinear architectural prior. A collaborative patch-group constraint exploits reconstruction self-similarity and optional position-independent matching to reference patches. A scheduled dictionary progressively shifts from reference-derived to reconstruction-derived patches to limit reference artifacts. Evaluation used the FORBILD phantom, simulated projections of LIDC-IDRI patient CT images, measured cheese and walnut CT data from the Finnish Inverse Problems Society, and SPARE Challenge Monte Carlo-simulated and clinical Varian raw projections for single-phase few-view reconstruction. Comparators included iterative, reference-guided, and DIP-based methods, patch denoising, and pretrained diffusion models. Quality was assessed by signal-to-noise ratio (SNR) and structural similarity index (SSIM). Results: PIE-DIP achieved the best overall reconstruction performance among the methods compared on each dataset. With appropriate scheduling, overlapping network optimization and guidance generation added no appreciable reconstruction time. Conclusions: PIE-DIP improved reconstruction without offline training by combining measurement-derived structure with selective patch guidance while limiting the influence of inaccurate references.",
+        "authors": [
+          "Ziyu Shu",
+          "Xin Qian",
+          "Zhixin Pan",
+          "Shuang Zhou",
+          "Liuxing Shen",
+          "Jingxuan Zhu",
+          "Zhaozheng Yin",
+          "Tiezhi Zhang"
+        ],
+        "published": "2026-11-30T00:21:49Z",
+        "pdf_url": "https://arxiv.org/pdf/2611.40192v1",
+        "score": 0.5532
+      }
+    ]
   },
   "Semiconductors": {
-    "pulled": 0,
-    "retained": 0,
-    "papers": []
+    "pulled": 30,
+    "retained": 8,
+    "papers": [
+      {
+        "arxiv_id": "2611.41750",
+        "title": "The Magnon Hall Effect as Amplifier and Switch in Current Conversion Processes in a Magnetic Insulator/Metal Heterostructure",
+        "abstract": "The transformation process(conversion)of a spin-wave current into a diffusive spin current mediated by conduction electrons has been examined within the context of the magnon Hall effect taking place in a magnetic insulator/non-magnetic metal heterostructure. It has been demonstrated that the thermal magnon Hall effect can be controlled through external parameters, such as an applied magnetic field or a temperature gradient, thereby affecting the current conversion mechanism. This conversion process can be utilized both to identify the interaction mechanism behind the magnon Hall effect and to measure its magnitude. Additionally, the thermal magnon Hall effect has been found to function as a separator, amplifier, and switch in current conversion processes.",
+        "authors": [
+          "I. I. Lyapilin"
+        ],
+        "published": "2026-11-30T17:56:12Z",
+        "pdf_url": "https://arxiv.org/pdf/2611.41750v1",
+        "score": 0.6844
+      },
+      {
+        "arxiv_id": "2611.39789",
+        "title": "Chiral phonon induced electron anomalous Hall effect in monolayer transition metal Dichalcogenides",
+        "abstract": "We study the chiral phonon induced electron anomalous Hall effect in monolayer transition metal Dichalcogenides with hole doping in this work. The chiral phonon has been observed in this system in experiment previously. The electron Hamiltonian of the system breaks inversion symmetry but preserves time reversal symmetry. The strong spin-orbit coupling in the valence band results in spin polarization in each valley and spin-valley locking. We show that though the intrinsic electron anomalous Hall effect vanishes in this system due to the time reversal symmetry of the electron Hamiltonian, the extrinsic contribution to the anomalous Hall conductivity due to chiral phonon scatterings with the electrons is finite because the chiral phonon breaks time reversal symmetry in the system. We studied both the deformation potential and vector potential couplings of the chiral phonon and electrons and showed that the anomalous charge Hall effect due to deformation potential coupling in the two valleys cancel each other in the system. However, the total anomalous charge Hall effect of the two valleys due to vector potential coupling is finite. Besides, the inversion symmetry breaking in the system also results in significant valley Hall effect which includes both intrinsic and extrinsic contribution and in turn leads to spin Hall effect due to the spin-valley locking.",
+        "authors": [
+          "Ka-San Mak",
+          "Jia-Xing Zhang",
+          "Wei Chen"
+        ],
+        "published": "2026-11-29T15:48:37Z",
+        "pdf_url": "https://arxiv.org/pdf/2611.39789v1",
+        "score": 0.6788
+      },
+      {
+        "arxiv_id": "2611.40022",
+        "title": "Substrate Screening for Compact Electron-on-Neon Multiqubit Architectures",
+        "abstract": "Scaling up electron-on-neon devices requires controllable coupling and suppressed crosstalk. We quantify substrate screening of Coulomb interactions and exchange couplings on thin solid neon films. Metallic screening permits appreciable exchange between nearby qubits while suppressing coupling to more distant electrons. Comparison with experiment provides model-dependent constraints on trapping configurations. These results motivate a compact multiqubit architecture that combines the existing superconducting resonator platform with metallic screening and local gate control.",
+        "authors": [
+          "Toshiaki Kanai",
+          "Chuanwei Zhang"
+        ],
+        "published": "2026-11-29T19:58:04Z",
+        "pdf_url": "https://arxiv.org/pdf/2611.40022v1",
+        "score": 0.6728
+      },
+      {
+        "arxiv_id": "2611.41352",
+        "title": "Partition-Resolved Self-Diagnosing Quantum Hall Arrays using Star-Mesh Topologies",
+        "abstract": "The use of quantized Hall array resistance standards requires verifying that element quantization has not broken down without exhaustive per-element testing. Here, a Sequential Precision Quantization Reliability criterion is extended to arbitrarily partitioned, subarray-resolved topologies. By mapping resistance deviations to non-uniform observation windows, two-terminal boundary verification is enabled. Epitaxial graphene devices are measured to provide practical knowledge for intuiting acceptable levels of confidence derived from the SPQR criterion. Furthermore, these analyses demonstrate that star-mesh configurations suppress the probability of undetected breakdown by several orders of magnitude, comfortably approaching or surpassing a proposed $5\u03c3$ metrological threshold.",
+        "authors": [
+          "DaVonne Henry",
+          "Dominick S. Scaletta",
+          "Tamar M. Padwa",
+          "Gretchen B. Ferguson",
+          "Evelyn E. Hopkins",
+          "Heather M. Hill",
+          "Dean G. Jarrett",
+          "David B. Newell",
+          "Albert F. Rigosi"
+        ],
+        "published": "2026-11-30T15:04:19Z",
+        "pdf_url": "https://arxiv.org/pdf/2611.41352v1",
+        "score": 0.6728
+      },
+      {
+        "arxiv_id": "2611.39993",
+        "title": "Hierarchical Magnetoelectric Coupling in Artificial Ferri-Order van der Waals Heterostructures",
+        "abstract": "Multistate magnetoelectric coupling offers a promising route toward nonvolatile multibit memory, yet most ferroic systems remain limited to binary switching. Although van der Waals (vdW) heterostructures provide exceptional freedom to integrate distinct ferroic building blocks, a general and scalable strategy for engineering ordered multistate magnetoelectric responses remains lacking. Here, we propose artificial ferri-order vdW heterostructures as a general platform for hierarchical magnetoelectric coupling. Independently switchable interfacial magnetoelectric channels with different threshold energy barriers are sequentially activated under an applied electric field, generating an ordered progression of nonvolatile magnetic states. Using a Sc2CO2/bilayer-CrGeTe3/Nb3Cl8 heterostructure as a prototype, first-principles calculations reveal four polarization-defined configurations mapped onto four distinct magnetic outputs. These states arise from two cooperative interfacial mechanisms: polarization reversal in Nb3Cl8 shifts inequivalent interfacial Cl atoms and tunes competing exchange pathways, whereas polarization switching in Sc2CO2 modifies the band alignment, drives charge transfer, and switches the magnetic order of CrGeTe3. The four resulting states exhibit distinct anomalous Hall responses, enabling electrical readouts. These results establish artificial ferri-order engineering as a scalable platform for programmable multilevel ferroic architectures, nonvolatile multibit memory, multivalued logic, and reconfigurable spintronics.",
+        "authors": [
+          "Xilong Xu",
+          "Li Yang"
+        ],
+        "published": "2026-11-29T19:13:17Z",
+        "pdf_url": "https://arxiv.org/pdf/2611.39993v1",
+        "score": 0.6559
+      },
+      {
+        "arxiv_id": "2611.41021",
+        "title": "Layer-Selective Interlayer Exciton-Polarons in a 2H-MoS$_2$ bilayer",
+        "abstract": "Exciton-Fermi polarons in two-dimensional (2D) semiconductors provide a platform for exploring quantum many-body interactions between bosons and fermions. While exciton-polaron physics has been extensively investigated in monolayer transition-metal dichalcogenides, the role of the layer degree of freedom in bilayer systems remains largely unexplored. Here, we investigate interlayer exciton (IX) polarons in electrically gated 2H-stacked bilayer MoS$_2$ using reflectance spectroscopy. Through layer-selective electron doping, we reveal a counterintuitive dependence of the polaron response on the spatial configuration of the interacting particles. When excess electrons occupy the electron layer of an IX, the attractive polaron branch becomes dominant, whereas electrons occupying the hole layer give rise to a predominantly repulsive polaron response, despite the stronger Coulomb attraction expected in the latter configuration. Calculations based on the ladder T-matrix approximation attribute this contrasting spectral-weight redistribution to the interplay between the binding energy of the underlying IX-electron bound state and the Fermi energy. Furthermore, the attractive polaron exhibits a pronounced energy splitting under hole-side doping, suggesting enhanced exchange interactions within the underlying IX-electron bound states. Our findings establish the layer degree of freedom as a control parameter for exciton-Fermi sea interactions, opening opportunities to explore spatially engineered many-body interactions in 2D quantum systems.",
+        "authors": [
+          "Seongwon Gim",
+          "Dianne Lee",
+          "Hyunjun Jo",
+          "Yongju Jeong",
+          "Kenji Watanabe",
+          "Takashi Taniguchi",
+          "Hyeonjun Baek"
+        ],
+        "published": "2026-11-30T12:19:36Z",
+        "pdf_url": "https://arxiv.org/pdf/2611.41021v1",
+        "score": 0.6506
+      },
+      {
+        "arxiv_id": "2611.39457",
+        "title": "Intrinsic Quantum Valley Hall Effect in Monolayer System",
+        "abstract": "We report an intrinsic quantum valley Hall (QVH) phase in monolayer honeycomb lattices that does not rely on real-space domain walls. A sublattice-dependent next-nearest-neighbor hopping generates a momentum-dependent mass that stabilizes valley-polarized edge states within a uniform bulk. We show that this phase admits a simple global geometric characterization: the Hamiltonian vector field $\\mathbf{d}(\\mathbf{k})$ forms a bowl-shaped surface that encloses the origin in parameter space. In this geometry, band-inversion surfaces (BIS) appear as closed loops that wind around the valley charges at $K$ and $K'$, providing a compact topological criterion for the emergence of momentum-separated valley edge modes. Transport simulations confirm a quantized, disorder-robust valley-polarized edge transport. Because the mechanism is formulated purely in terms of the $\\mathbf{d}(\\mathbf{k})$ texture, it offers a lattice-agnostic design principle for intrinsic valleytronics in electronic, photonic and acoustic metamaterials.",
+        "authors": [
+          "Yu-Hao Wan",
+          "Cheng-Ming Miao",
+          "Yu-Cheng Zhuang",
+          "Qing-Feng Sun"
+        ],
+        "published": "2026-11-29T08:47:12Z",
+        "pdf_url": "https://arxiv.org/pdf/2611.39457v1",
+        "score": 0.642
+      },
+      {
+        "arxiv_id": "2611.40602",
+        "title": "Beyond the CrI$_3$ Prototype: Rectangular Networks in Two-Dimensional Transition-Metal Fluorides",
+        "abstract": "The honeycomb lattice of CrI$_3$ has guided the search for two-dimensional transition-metal trihalides, yet this prototype overlooks a systematic preference for rectangular networks among fluorides. These networks have experimental counterparts in the layers of bulk post-perovskite NaFeF$_3$, NaNiF$_3$, and NaCoF$_3$. We compare honeycomb and rectangular monolayers across 32 compositions. Magnetic MACE phonon calculations indicate that 57 of the 64 structures are dynamically stable, including all eight rectangular fluorides. First-principles energies favor rectangular networks for seven of eight fluorides and honeycomb networks for 22 of 24 heavier halides. In rectangular FeF$_3$, an isolated upper valence band supports quasi-one-dimensional holes whose transport-distribution anisotropy exceeds 100 across a 0.20 eV window and peaks near 1200, while conduction-band electrons have nearly isotropic in-plane masses. Rectangular fluorides thus emerge as a distinct family of two-dimensional magnets, exemplified by the pronounced carrier-dependent transport anisotropy of r-FeF$_3$.",
+        "authors": [
+          "Xin Chen",
+          "Jin Zou",
+          "Zhen Han",
+          "Peng Zhang",
+          "Xu Cheng",
+          "Duo Wang"
+        ],
+        "published": "2026-11-30T07:26:59Z",
+        "pdf_url": "https://arxiv.org/pdf/2611.40602v1",
+        "score": 0.6413
+      }
+    ]
   },
   "Embedded Systems": {
-    "pulled": 0,
-    "retained": 0,
-    "papers": []
+    "pulled": 26,
+    "retained": 8,
+    "papers": [
+      {
+        "arxiv_id": "2611.41866",
+        "title": "StreamHD: A Streaming FPGA Architecture for Graph Classification with Hyperdimensional Computing",
+        "abstract": "Real-time, energy-efficient inference on edge devices is essential for graph classification across a range of applications. Hyperdimensional Computing (HDC) is a brain-inspired computing paradigm that encodes input features into low-precision, high-dimensional vectors with simple element-wise operations, making it well-suited for resource-constrained edge platforms. Recent work enhances HDC accuracy for graph classification via Nystr\u00f6m kernel approximations. Existing FPGA implementations of Nystr\u00f6m-based HDC, however, primarily target small graph benchmarks and execute processing stages sequentially. This limits support for large graphs and increases end-to-end inference latency. To address these challenges, we propose StreamHD, a streaming FPGA architecture for Nystr\u00f6m based HDC graph classification at the edge that supports graphs exceeding on-chip storage capacity while reducing end-to-end inference latency. Implemented on an AMD Zynq UltraScale+ (ZCU104) FPGA, StreamHD achieves an average 3.1x speedup over the non-streaming implementation. Compared with optimized CPU and GPU baselines, StreamHD achieves 14.3x (8.4x) speedup and 199.7x (273.8x) better energy efficiency, respectively.",
+        "authors": [
+          "Jebacyril Arockiaraj",
+          "Dhruv Parikh",
+          "Viktor Prasanna"
+        ],
+        "published": "2026-11-30T18:47:26Z",
+        "pdf_url": "https://arxiv.org/pdf/2611.41866v1",
+        "score": 0.6353
+      },
+      {
+        "arxiv_id": "2611.40175",
+        "title": "Exploring Runtime-Configurable Piecewise Linear Function Interpolation for FPGA-Based LLM Hardware Acceleration",
+        "abstract": "Non-linear functions constitute a significant computational cost in modern Transformer-based AI inference. While FPGAs improve efficiency through custom numerical representations, most implementations rely on function-specific hardware that limits flexibility and cross-model reuse. This work presents an FPGA accelerator featuring a specialized hardware datapath that evaluates multiple non-linear functions (exponential, GELU, ReLU, Sigmoid, Swish (SiLU), and tanh) via runtime coefficient configuration. Implemented on an AMD Alveo U55C FPGA, the architecture achieves fixed-point approximation errors on the order of $10^{-3}$ at 24-bit and 32-bit precisions. Integrating the framework into the \\texttt{Qwen2.5-0.5B-Instruct} inference pipeline demonstrates that Q16.16, Q8.16, and Q8.8 configurations preserve stable language generation behavior, increasing cross-entropy loss by $\\approx 0.083$ and perplexity from 11.31 to 12.29 relative to the FP32 baseline, while Q4.4 causes numerical failure. The results demonstrate that the proposed non-uniform piecewise-linear approach provides a practical balance between numerical fidelity, resource utilization, and architectural flexibility for reusable neural network acceleration.",
+        "authors": [
+          "Patrick Nepveu-Nelson",
+          "Fabiola Jim\u00e9nez-Chac\u00f3n",
+          "Roger Morales-Monge",
+          "Luis G. Le\u00f3n-Vega",
+          "Jorge Castro-God\u00ednez"
+        ],
+        "published": "2026-11-29T23:54:57Z",
+        "pdf_url": "https://arxiv.org/pdf/2611.40175v1",
+        "score": 0.6332
+      },
+      {
+        "arxiv_id": "2611.41651",
+        "title": "A Programmable SoC for Heterogeneous Neural Acquisition",
+        "abstract": "Neural interfaces are used across a wide range of applications, each with different requirements for signal bandwidth, information content, processing, and communication. However, implantable electronics are severely constrained in power and area, making a one-size-fits-all acquisition approach inefficient when only reduced-bandwidth signals, features, or sparse events are needed. This work explores heterogeneous acquisition with a shared programmable infrastructure. HEEPokranios, a 65-nm system-on-chip (SoC), integrates delta-sigma, voltage-controlled oscillator, and level-crossing acquisition paths with analog band-power extraction and a common 32-bit RISC-V back-end. Dedicated processing, event handling, DMA-based data movement, buffering, and wired or wireless communication support different neural-data representations. The shared acquisition funnel occupies 2,282 $\u03bc$m$^2$ (0.08% of the active core) and consumes 0.18 $\u03bc$W at 1 MHz. Representative end-to-end paths are simulated using artifact-laden non-human primate microwire neural recordings. Example configurations include a 5-channel wired mode producing 641 kbps at 29 $\u03bc$W/ch, a 5-channel wireless mode producing 33.8 kbps at 27 $\u03bc$W/ch, and a 2-channel local-processing mode operating at 73 $\u03bc$W/ch without continuous off-chip transmission. Simulation results illustrate the value of integrating heterogeneous acquisition strategies within a shared programmable system to address diverse neural-interface requirements.",
+        "authors": [
+          "Juan Sapriza",
+          "Natalia Mart\u00ednez",
+          "Tommaso Terzano",
+          "David Mallas\u00e9n",
+          "Davide Schiavone",
+          "Berkay \u00d6zbek",
+          "Timothy G. Constandinou",
+          "David Atienza"
+        ],
+        "published": "2026-11-30T17:11:08Z",
+        "pdf_url": "https://arxiv.org/pdf/2611.41651v1",
+        "score": 0.6323
+      },
+      {
+        "arxiv_id": "2611.40606",
+        "title": "sail-x86: Formalizing x86-64 for Full-System Execution and Machine-Code Verification",
+        "abstract": "Executable formal specifications support reliable emulation, binary analysis, and formal verification of machine code. However, existing x86-64 specifications remain incomplete, and direct translations of instruction pseudocode introduce data-dependent branches that increase path exploration during symbolic execution. We present sail-x86, to our knowledge the most comprehensive executable formal specification of x86-64, written in Sail. It covers 96% (4,043 of 4,218) of the instructions in Intel's architecture manual and key system features including paging, exception handling, and virtualization. We construct and validate sail-x86 through large language model (LLM)-assisted translation, manual review, hardware differential testing, and full-system execution. Its emulator boots unmodified Linux and Windows 95 and runs a guest using Linux KVM. Validation also revealed a bug in Intel's architecture manual and a case where Linux relies on behavior that the manual leaves undefined. To reduce path exploration during symbolic execution, we use equivalence-checked refactoring to reduce data-dependent branching in the specification. To demonstrate the utility of sail-x86 for machine-code verification, we extract 5,446 straight-line blocks from the handwritten assembly of seven widely used programs and ask an LLM to propose shorter rewrites. sail-x86 proves 714 of the proposals equivalent to the originals and refutes 41 with concrete counterexamples.",
+        "authors": [
+          "Rui Ueyama",
+          "Takahiro Shinagawa"
+        ],
+        "published": "2026-11-30T07:32:18Z",
+        "pdf_url": "https://arxiv.org/pdf/2611.40606v1",
+        "score": 0.6294
+      },
+      {
+        "arxiv_id": "2611.40538",
+        "title": "Let2Gain: Efficient LLM Inference on 2.5D Chiplet Architecture using 2T Gain-Cell Memory",
+        "abstract": "As computation and memory demands for AI workloads grow, 2.5D accelerators offer a scalable alternative to low-yield monolithic dies. While prior work has focused on reducing data communication, on-chip SRAM dominates energy and area costs during LLM inference. 2T GainCell (GC) memories are a promising alternative due to higher density and lower-leakage than SRAM. However, their limited retention and read bandwidth have prevented their use as general-purpose cache. No prior work has explored LLM inference mapping on 2.5D accelerators while replacing the SRAM cache hierarchy with such energy-efficient but short-retention, slower memories. We present Let2Gain, an end-to-end framework evaluating 2T GainCells as on-chip cache in 2.5D LLM accelerators. Using a GainCell-aware scheduler/mapper along with data-lifetime and thermal simulation-guided refresh energy evaluation, Let2Gain shows that SRAM can be fully replaced by GainCells if occasional throughput loss is acceptable. Across diverse LLMs and serving workloads, we find that for moderately sized caches, nearly all data tiles fit within retention limits, yielding <1% refresh energy overhead. A pure GainCell cache hierarchy reduces inference energy by up to 2.15x, improves efficiency (tokens/s/(W-mm2)) by up to 2.83x-though at the cost of up to 1.21x slower inference than SRAM-based designs. Design space exploration (DSE) further finds that throughput-prioritized designs favor a hybrid GC-SRAM split, achieving up to 2.2x efficiency at iso-runtime with SRAM, while energy-optimal designs converge on a pure GainCell stack with >2x inference energy reduction.",
+        "authors": [
+          "Arkapravo Ghosh",
+          "XinXin Wang",
+          "Shuhan Liu",
+          "Varun Manjunath",
+          "H. -S. Philip Wong",
+          "Priyadarshini Panda"
+        ],
+        "published": "2026-11-30T06:18:44Z",
+        "pdf_url": "https://arxiv.org/pdf/2611.40538v1",
+        "score": 0.6215
+      },
+      {
+        "arxiv_id": "2611.39330",
+        "title": "SDCoder: LLM-Based Timing Constraint Generation via RL and Type-Routed Reference Injection",
+        "abstract": "Synopsys Design Constraints (SDC) scripts define the timing requirements used in synthesis and static timing analysis. Generating correct SDC scripts from specifications and RTL is challenging because a script may execute successfully while still missing required constraints or targeting incorrect design objects. We present SDCoder, a locally deployable 14B model for automatic SDC generation. We first build 61,826 verified training examples and train the model using supervised fine-tuning followed by reinforcement learning (GRPO) with OpenSTA-based rewards. However, we find that GRPO struggles with constraint types that rarely appear correctly in sampled outputs, particularly multicycle paths. To address this limitation, we measure recall for each constraint type and identify those that remain poorly learned. We then fine-tune the model on complete reference scripts containing these types, together with replay data to preserve previously learned capabilities. We also introduce SDCBench-X, a 140-task benchmark that evaluates generated scripts by comparing their resulting constraint states with references. SDCoder passes 87 of 100 general tasks and 39 of 40 rare-type tasks, compared with 84 and 4 for GRPO alone and 72 and 22 for GPT-6.1-sol. On the existing SDCBench, SDCoder matches GPT-6.1-sol at pass@1, passing 19 of 22 tasks.",
+        "authors": [
+          "Qingyun Zou",
+          "Bin Gao",
+          "Chunlin Tian",
+          "Wenju Zhao",
+          "Mingjia Fan",
+          "Zhou Wang",
+          "Weng-Fai Wong",
+          "Bingsheng He",
+          "Tulika Mitra"
+        ],
+        "published": "2026-11-29T04:43:03Z",
+        "pdf_url": "https://arxiv.org/pdf/2611.39330v1",
+        "score": 0.6203
+      },
+      {
+        "arxiv_id": "2611.39504",
+        "title": "ReSynP3D: Bridging Logic Resynthesis and Tier Repartitioning during 3D IC Placement Optimization",
+        "abstract": "As Moore's law slows, 3D ICs offer a promising path to continued improvements in performance and energy efficiency. In 3D ICs, Boolean structure and tier assignment jointly determine critical-path delay, yet fixing the logic structure before placement leaves cross-tier restructuring opportunities unexplored. We present ReSynP3D, a timing-driven cross-tier logic resynthesis method integrated into placement iterations. It restructures critical combinational regions across dies using Boolean transformations and timing-aware technology mapping under placement-derived boundary timing and load constraints. Internal cross-tier connections can change while the region's input-output functionality is preserved. A measured cross-tier delay penalty guides resynthesis, and criticality-weighted local tier repartitioning assigns the replacement cells to the two tiers. Together, these steps target cell delay and tier crossings, with power, performance, and area (PPA) evaluated after routing. Across the 16 reported cases on eight designs and two technology nodes, ReSynP3D improves WNS-derived post-route frequency by 9.1% on average and up to 34.2% over open-source Pin-3D.",
+        "authors": [
+          "Shuo Ren",
+          "Shixi Chen",
+          "Yaohui Han",
+          "Fangzhou Liu",
+          "Mingjun Li",
+          "Libo Shen",
+          "Xuanqi Chen",
+          "Rongliang Fu",
+          "Bei Yu",
+          "Tsung-Yi Ho"
+        ],
+        "published": "2026-11-29T09:56:18Z",
+        "pdf_url": "https://arxiv.org/pdf/2611.39504v1",
+        "score": 0.6201
+      },
+      {
+        "arxiv_id": "2611.40808",
+        "title": "Cost-Aware cHBM-Array Accelerator for LLM Decoding",
+        "abstract": "Autoregressive decoding of mixture-of-experts (MoE) large language models is predominantly memory-bound due to low arithmetic intensity of attention and MoE layers. Conventional GPU$\\unicode{x2013}$HBM architectures face a GPU shoreline bottleneck limiting aggregate memory bandwidth scaling with more HBM stacks. While 3D-stacked near-memory architectures can overcome this bottleneck by vertically integrating compute logic with DRAM, existing designs often incur prohibitive area, power, and packaging overheads from overprovisioning compute and die-to-die (D2D) resources. Resolving these tradeoffs requires an architecture that jointly optimizes performance, physical feasibility, and manufacturing cost. We propose CASCADE, a cost-aware memory-centric accelerator that executes the entire decode phase on an array of low-power, compute-enabled custom HBM (cHBM) chiplets. Through workload-driven design space exploration (DSE), CASCADE co-optimizes compute throughput, D2D bandwidth, and HBM stack height against physical layout and cost constraints, enabling low-cost standard organic-substrate packaging. To efficiently utilize its distributed resources, CASCADE employs two-dimensional parallelism strategies. Because the optimal strategy for CASCADE varies with workload characteristics, we identify the optimal one for each workload through DSE. CASCADE achieves up to 4.65$\\times$ higher decode throughput and 8.26$\\times$ higher energy efficiency than state-of-the-art accelerators, with an estimated 38.4% lower per-package manufacturing cost than a prior chiplet-array architecture.",
+        "authors": [
+          "Daegun Yoon",
+          "Yunki Han",
+          "Jinlin Wu",
+          "Soohong Ahn",
+          "Jiwan Kim",
+          "Nameun Kang",
+          "Myunghyun Rhee",
+          "Donghyeon Yi",
+          "Mingoo Kang",
+          "Joohyung Kim",
+          "Ieryung Park",
+          "Minxuan Zhou",
+          "Youngpyo Joo",
+          "Hoshik Kim",
+          "Joonseop Sim"
+        ],
+        "published": "2026-11-30T09:49:54Z",
+        "pdf_url": "https://arxiv.org/pdf/2611.40808v1",
+        "score": 0.6169
+      }
+    ]
   }
 }
