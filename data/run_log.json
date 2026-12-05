@@ -1,100 +1,100 @@
 {
-  "run_timestamp": "2026-12-04T03:51:37.672449+00:00",
+  "run_timestamp": "2026-12-05T11:28:03.538541+00:00",
   "cycle_hours": 48,
-  "duration_seconds": 90.78,
+  "duration_seconds": 104.28,
   "sectors": {
     "AI": {
       "name": "AI",
       "pulled": 30,
       "retained": 10,
-      "duration_seconds": 11.45,
+      "duration_seconds": 16.49,
       "ok": true,
       "error": null,
-      "score_min": 0.44335025548934937,
-      "score_max": 0.6369229555130005,
-      "score_mean": 0.5235117673873901
+      "score_min": 0.4092656075954437,
+      "score_max": 0.624722957611084,
+      "score_mean": 0.5233614444732666
     },
     "ML": {
       "name": "ML",
       "pulled": 30,
       "retained": 10,
-      "duration_seconds": 12.08,
+      "duration_seconds": 14.24,
       "ok": true,
       "error": null,
-      "score_min": 0.4889337718486786,
-      "score_max": 0.6669697761535645,
-      "score_mean": 0.5686862468719482
+      "score_min": 0.49479764699935913,
+      "score_max": 0.6722081899642944,
+      "score_mean": 0.5592094659805298
     },
     "DL": {
       "name": "DL",
       "pulled": 30,
       "retained": 10,
-      "duration_seconds": 11.96,
+      "duration_seconds": 13.25,
       "ok": true,
       "error": null,
-      "score_min": 0.47206681966781616,
-      "score_max": 0.6410484313964844,
-      "score_mean": 0.5695255398750305
+      "score_min": 0.4880214333534241,
+      "score_max": 0.6472851037979126,
+      "score_mean": 0.5623940825462341
     },
     "RL": {
       "name": "RL",
       "pulled": 30,
       "retained": 10,
-      "duration_seconds": 12.0,
+      "duration_seconds": 13.64,
       "ok": true,
       "error": null,
-      "score_min": 0.4573681950569153,
-      "score_max": 0.683635413646698,
-      "score_mean": 0.5352967381477356
+      "score_min": 0.45016083121299744,
+      "score_max": 0.6153006553649902,
+      "score_mean": 0.5260260105133057
     },
     "Robotics": {
       "name": "Robotics",
       "pulled": 30,
       "retained": 10,
-      "duration_seconds": 11.12,
+      "duration_seconds": 15.45,
       "ok": true,
       "error": null,
-      "score_min": 0.4419192671775818,
-      "score_max": 0.6360040903091431,
-      "score_mean": 0.5631739497184753
+      "score_min": 0.4714427590370178,
+      "score_max": 0.6722210645675659,
+      "score_mean": 0.5725318789482117
     },
     "Radiotherapy": {
       "name": "Radiotherapy",
-      "pulled": 14,
-      "retained": 8,
-      "duration_seconds": 5.41,
+      "pulled": 8,
+      "retained": 7,
+      "duration_seconds": 3.65,
       "ok": true,
       "error": null,
-      "score_min": 0.5437802076339722,
+      "score_min": 0.5454339981079102,
       "score_max": 0.682361364364624,
-      "score_mean": 0.5871997475624084
+      "score_mean": 0.5827330350875854
     },
     "Semiconductors": {
       "name": "Semiconductors",
       "pulled": 30,
       "retained": 8,
-      "duration_seconds": 13.44,
+      "duration_seconds": 15.84,
       "ok": true,
       "error": null,
-      "score_min": 0.49644654989242554,
-      "score_max": 0.7104063034057617,
-      "score_mean": 0.5977361798286438
+      "score_min": 0.4757041931152344,
+      "score_max": 0.7104063630104065,
+      "score_mean": 0.5860312581062317
     },
     "Embedded Systems": {
       "name": "Embedded Systems",
-      "pulled": 30,
+      "pulled": 21,
       "retained": 8,
-      "duration_seconds": 13.32,
+      "duration_seconds": 11.71,
       "ok": true,
       "error": null,
-      "score_min": 0.5335856676101685,
-      "score_max": 0.6780920028686523,
-      "score_mean": 0.6102465987205505
+      "score_min": 0.5344632863998413,
+      "score_max": 0.6637690663337708,
+      "score_mean": 0.6004093885421753
     }
   },
   "totals": {
-    "pulled": 224,
-    "retained": 74,
+    "pulled": 209,
+    "retained": 73,
     "failed_sectors": 0
   }
 }
