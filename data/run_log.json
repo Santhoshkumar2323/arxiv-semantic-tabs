@@ -1,100 +1,100 @@
 {
-  "run_timestamp": "2026-12-07T12:35:40.488060+00:00",
+  "run_timestamp": "2026-12-09T15:54:48.605829+00:00",
   "cycle_hours": 48,
-  "duration_seconds": 193.8,
+  "duration_seconds": 123.62,
   "sectors": {
     "AI": {
       "name": "AI",
-      "pulled": 0,
-      "retained": 0,
-      "duration_seconds": 71.25,
-      "ok": false,
-      "error": "RuntimeError: arXiv API failed after 3 attempts: 429 Client Error: Unknown Error for url: https://export.arxiv.org/api/query?search_query=%28cat%3Acs.AI%29+AND+submittedDate%3A%5B202612041232+TO+202612071232%5D&start=0&max_results=30&sortBy=submittedDate&sortOrder=descending",
-      "score_min": null,
-      "score_max": null,
-      "score_mean": null
+      "pulled": 30,
+      "retained": 10,
+      "duration_seconds": 19.52,
+      "ok": true,
+      "error": null,
+      "score_min": 0.4384526014328003,
+      "score_max": 0.6257834434509277,
+      "score_mean": 0.524639368057251
     },
     "ML": {
       "name": "ML",
       "pulled": 30,
       "retained": 10,
-      "duration_seconds": 43.44,
+      "duration_seconds": 16.59,
       "ok": true,
       "error": null,
-      "score_min": 0.4925834536552429,
-      "score_max": 0.6333941221237183,
-      "score_mean": 0.5656363368034363
+      "score_min": 0.49776357412338257,
+      "score_max": 0.6983264684677124,
+      "score_mean": 0.5700860619544983
     },
     "DL": {
       "name": "DL",
       "pulled": 30,
       "retained": 10,
-      "duration_seconds": 22.01,
+      "duration_seconds": 15.56,
       "ok": true,
       "error": null,
-      "score_min": 0.5040168762207031,
-      "score_max": 0.6085392236709595,
-      "score_mean": 0.5628030896186829
+      "score_min": 0.4569353759288788,
+      "score_max": 0.6427949070930481,
+      "score_mean": 0.5607090592384338
     },
     "RL": {
       "name": "RL",
       "pulled": 30,
       "retained": 10,
-      "duration_seconds": 26.73,
+      "duration_seconds": 14.64,
       "ok": true,
       "error": null,
-      "score_min": 0.44567611813545227,
-      "score_max": 0.7297795414924622,
-      "score_mean": 0.5392634868621826
+      "score_min": 0.4536473751068115,
+      "score_max": 0.6619341373443604,
+      "score_mean": 0.5427512526512146
     },
     "Robotics": {
       "name": "Robotics",
-      "pulled": 19,
+      "pulled": 30,
       "retained": 10,
-      "duration_seconds": 9.15,
+      "duration_seconds": 14.37,
       "ok": true,
       "error": null,
-      "score_min": 0.516814649105072,
-      "score_max": 0.6237068176269531,
-      "score_mean": 0.5724736452102661
+      "score_min": 0.49412772059440613,
+      "score_max": 0.6504026055335999,
+      "score_mean": 0.5703176259994507
     },
     "Radiotherapy": {
       "name": "Radiotherapy",
-      "pulled": 3,
-      "retained": 3,
-      "duration_seconds": 1.67,
+      "pulled": 11,
+      "retained": 8,
+      "duration_seconds": 6.73,
       "ok": true,
       "error": null,
-      "score_min": 0.49711528420448303,
-      "score_max": 0.6276799440383911,
-      "score_mean": 0.5644997954368591
+      "score_min": 0.4922541379928589,
+      "score_max": 0.7407020330429077,
+      "score_mean": 0.595614492893219
     },
     "Semiconductors": {
       "name": "Semiconductors",
-      "pulled": 12,
+      "pulled": 30,
       "retained": 8,
-      "duration_seconds": 8.91,
+      "duration_seconds": 18.51,
       "ok": true,
       "error": null,
-      "score_min": 0.5072275400161743,
-      "score_max": 0.6432598233222961,
-      "score_mean": 0.5793465375900269
+      "score_min": 0.5075088739395142,
+      "score_max": 0.7053618431091309,
+      "score_mean": 0.601919949054718
     },
     "Embedded Systems": {
       "name": "Embedded Systems",
-      "pulled": 0,
-      "retained": 0,
-      "duration_seconds": 10.64,
+      "pulled": 29,
+      "retained": 8,
+      "duration_seconds": 17.71,
       "ok": true,
       "error": null,
-      "score_min": null,
-      "score_max": null,
-      "score_mean": null
+      "score_min": 0.5029009580612183,
+      "score_max": 0.6802023649215698,
+      "score_mean": 0.5986932516098022
     }
   },
   "totals": {
-    "pulled": 124,
-    "retained": 51,
-    "failed_sectors": 1
+    "pulled": 220,
+    "retained": 74,
+    "failed_sectors": 0
   }
 }
