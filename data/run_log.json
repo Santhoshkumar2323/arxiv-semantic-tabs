@@ -1,13 +1,13 @@
 {
-  "run_timestamp": "2026-12-11T18:59:29.844321+00:00",
+  "run_timestamp": "2026-12-13T16:58:37.112504+00:00",
   "cycle_hours": 48,
-  "duration_seconds": 119.87,
+  "duration_seconds": 72.01,
   "sectors": {
     "AI": {
       "name": "AI",
       "pulled": 30,
       "retained": 10,
-      "duration_seconds": 15.88,
+      "duration_seconds": 14.87,
       "ok": true,
       "error": null,
       "score_min": 0.4465131163597107,
@@ -18,7 +18,7 @@
       "name": "ML",
       "pulled": 30,
       "retained": 10,
-      "duration_seconds": 14.51,
+      "duration_seconds": 13.33,
       "ok": true,
       "error": null,
       "score_min": 0.4858337640762329,
@@ -29,7 +29,7 @@
       "name": "DL",
       "pulled": 30,
       "retained": 10,
-      "duration_seconds": 15.63,
+      "duration_seconds": 14.26,
       "ok": true,
       "error": null,
       "score_min": 0.4816707968711853,
@@ -40,7 +40,7 @@
       "name": "RL",
       "pulled": 30,
       "retained": 10,
-      "duration_seconds": 15.65,
+      "duration_seconds": 15.0,
       "ok": true,
       "error": null,
       "score_min": 0.4570213258266449,
@@ -49,52 +49,52 @@
     },
     "Robotics": {
       "name": "Robotics",
-      "pulled": 30,
+      "pulled": 12,
       "retained": 10,
-      "duration_seconds": 18.16,
+      "duration_seconds": 6.85,
       "ok": true,
       "error": null,
       "score_min": 0.514399528503418,
-      "score_max": 0.6355255842208862,
-      "score_mean": 0.5776960849761963
+      "score_max": 0.614625096321106,
+      "score_mean": 0.5769340395927429
     },
     "Radiotherapy": {
       "name": "Radiotherapy",
-      "pulled": 10,
-      "retained": 8,
-      "duration_seconds": 5.66,
+      "pulled": 0,
+      "retained": 0,
+      "duration_seconds": 0.25,
       "ok": true,
       "error": null,
-      "score_min": 0.5184481143951416,
-      "score_max": 0.6751465797424316,
-      "score_mean": 0.6254148483276367
+      "score_min": null,
+      "score_max": null,
+      "score_mean": null
     },
     "Semiconductors": {
       "name": "Semiconductors",
-      "pulled": 30,
-      "retained": 8,
-      "duration_seconds": 16.91,
+      "pulled": 4,
+      "retained": 4,
+      "duration_seconds": 4.93,
       "ok": true,
       "error": null,
       "score_min": 0.4954771101474762,
-      "score_max": 0.6799672245979309,
-      "score_mean": 0.5954403281211853
+      "score_max": 0.654217004776001,
+      "score_mean": 0.5880439281463623
     },
     "Embedded Systems": {
       "name": "Embedded Systems",
-      "pulled": 30,
-      "retained": 8,
-      "duration_seconds": 17.46,
+      "pulled": 3,
+      "retained": 3,
+      "duration_seconds": 2.52,
       "ok": true,
       "error": null,
-      "score_min": 0.49298763275146484,
-      "score_max": 0.6943372488021851,
-      "score_mean": 0.6013979315757751
+      "score_min": 0.5482476949691772,
+      "score_max": 0.6217008829116821,
+      "score_mean": 0.587865948677063
     }
   },
   "totals": {
-    "pulled": 220,
-    "retained": 74,
+    "pulled": 139,
+    "retained": 57,
     "failed_sectors": 0
   }
 }
