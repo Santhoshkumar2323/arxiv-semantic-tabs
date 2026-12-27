@@ -989,41 +989,9 @@
     ]
   },
   "Radiotherapy": {
-    "pulled": 11,
-    "retained": 8,
+    "pulled": 1,
+    "retained": 1,
     "papers": [
-      {
-        "arxiv_id": "2612.40047",
-        "title": "Patient-CT-based Monte Carlo generation and evaluation of paired dose and local Cherenkov data",
-        "abstract": "We developed and evaluated a patient CT-based Monte Carlo (MC) method to determine where local Cherenkov photon creation follows absorbed dose in heterogeneous anatomy under clinical treatment plans. Geant4 simulations combined CT-derived density and material composition with a water-like refractive index for all tissues and a refractive index of 1 for air. For two flattening-filter-free stereotactic arc plans (10 MV prostate and 6 MV lung), we scored dose and photon counts from the same particle histories on the treatment planning system (TPS) dose grid. We compared independently normalized distributions using profiles, regional volume histograms, and 3D gamma analysis (global 3%/3 mm with a 10% threshold). Full-volume gamma passing rates for TPS versus MC dose were 97.39% for prostate and 87.02% for lung. Corresponding rates for MC dose versus local Cherenkov counts were 99.87% and 63.47%. In the lung case, the dose-Cherenkov passing rate was 96.36% in the body excluding the lungs, 32.14% in the lungs, and 40.40% in the planning target volume (PTV). Above the 10% dose threshold, 50% of lung voxels and 24% of PTV voxels recorded no photons. Scoring cells classified entirely as air received dose but produced no Cherenkov photons. For the mean of five lung simulations using the same phase-space records and different seeds, median voxelwise relative standard errors in the PTV were 1.60% for dose and 1.79% for photon counts. Under the uniform tissue refractive index assumption, local Cherenkov creation closely followed dose in soft tissue and bone. In aerated lung, relating local Cherenkov creation to dose requires accounting for the CT-derived air distribution. The local photon counts provide a source term for optical transport modeling and a basis for predicting dose from local Cherenkov data.",
-        "authors": [
-          "Xianghuan He",
-          "Changyu Sun",
-          "Yao Hao",
-          "Robert P. Thomen",
-          "Andy N. Wiles",
-          "Gregory B. Biedermann",
-          "Brian W. Pogue",
-          "Rongxiao Zhang"
-        ],
-        "published": "2026-12-23T22:35:28Z",
-        "pdf_url": "https://arxiv.org/pdf/2612.40047v1",
-        "score": 0.7092
-      },
-      {
-        "arxiv_id": "2612.39259",
-        "title": "VICTRE-Paired: a multi-dose breast tomosynthesis dataset for low-dose reconstruction, denoising and lesion detection",
-        "abstract": "The development and evaluation of low-dose digital breast tomosynthesis (DBT) reconstruction methods require projection data acquired at different dose levels and corresponding full-dose reference images of the same breast. However, publicly available datasets meeting these requirements are scarce. In this study, we introduce VICTRE-Paired, a dataset developed by extending the FDA's Virtual Imaging Clinical Trial for Regulatory Evaluation (VICTRE), originally designed to compare the lesion detection performance of DBT and digital mammography. For each of 2,993 virtual breast phantoms representing four breast density classes, we converted the original 25 Monte Carlo projections into line integrals and established the acquisition geometry required for image reconstruction. Using the original screening dose as the full dose, we simulated additional projections at 50%, 25%, and 10% of this dose by modelling quantum and electronic noise. We reconstructed a full-dose reference volume for each phantom using OS-SART and paired it with the corresponding projection data at all four dose levels. The dataset also includes digital mammograms at each dose level, lesion and control locations, and the original VICTRE filtered back-projection reconstructions for 2,760 phantoms. Technical validation assessed the consistency of the acquisition geometry, the simulated noise characteristics, and the spatial alignment of the reference volumes. VICTRE-Paired provides a common framework for developing and comparing conventional, supervised, and self-supervised DBT reconstruction methods across different dose levels and for investigating the effects of dose reduction on mass detectability.",
-        "authors": [
-          "Yusuf Talha Ba\u015fak",
-          "Mehmet Ozan \u00dcnal",
-          "Metin Erta\u015f",
-          "\u0130sa Y\u0131ld\u0131r\u0131m"
-        ],
-        "published": "2026-12-23T14:56:15Z",
-        "pdf_url": "https://arxiv.org/pdf/2612.39259v1",
-        "score": 0.6506
-      },
       {
         "arxiv_id": "2612.40823",
         "title": "Stochastic analysis of spatio-temporal proximity in particle beams at ultra-high dose rate irradiation and interplay with radiation chemistry scales",
@@ -1039,175 +1007,13 @@
         "published": "2026-12-24T11:35:14Z",
         "pdf_url": "https://arxiv.org/pdf/2612.40823v1",
         "score": 0.6317
-      },
-      {
-        "arxiv_id": "2612.38638",
-        "title": "Tau2Braak: MRI-Free Tau-PET Braak Staging via Discrete Flow Matching for Alzheimer's Disease",
-        "abstract": "Most positron emission tomography (PET) studies of Alzheimer's disease report amyloid positivity, whereas Tau-PET Braak staging shows how far neurofibrillary tangles have spread. Automated Braak staging needs a structural MRI, a second scan that adds cost and is often unavailable, or replaces the subject's anatomy with a population template. We hypothesize that Tau-PET alone suffices and present Tau2Braak, which stages a single [18F]MK-6240 Tau-PET scan from Braak 0 to VI, with three novel contributions: (1) MRI-Free Braak Staging, (2) Generative Anatomy with Rule Rollouts and (3) Labeled Synthetic Tau-PET Generation (SynTauGen). Discrete flow matching samples plausible Braak anatomies from PET alone, and one ordinal network averages its prediction over them. Reading the expert rule on every sample certifies the stage when these rule rollouts agree and flags the rest for MRI, and synthetic scans balance and expand the training set. Against expert labels for 167 scans from two sites, in 5-fold cross-validation, Tau2Braak reaches 84.9% 7-stage and 89.6% 4-class accuracy in seconds per scan, on par with the MRI approach. Without retraining, it reaches 77.1% and 80.5% on ADNI4 and 69.8% and 72.8% on NACC.",
-        "authors": [
-          "Saurav Dosi",
-          "Wanbin Tan",
-          "Hassan Rivaz",
-          "Gloria Chiang",
-          "Amir H. Goldan"
-        ],
-        "published": "2026-12-23T09:06:13Z",
-        "pdf_url": "https://arxiv.org/pdf/2612.38638v1",
-        "score": 0.5778
-      },
-      {
-        "arxiv_id": "2612.37565",
-        "title": "Rethinking Isotropic Resampling: Training-Free Native-Grid Segmentation of Thick-Slice Brain Tumor MRI",
-        "abstract": "Segmentation networks for brain tumor MRI are typically trained on 1-mm isotropic volumes, whereas clinical scans often have a slice spacing of 5-7 mm. Because their spatial operations are defined in voxels, clinical scans are resampled to the training grid at the cost of altering the acquired image. We developed a training-free physical-space conversion that executes a pretrained network on the native acquired grid. The conversion derives the physical scale of each spatial operation (kernel sampling, encoder strides, sliding windows, and decoder alignment) from the stored voxel spacing. The learned weights remain unchanged, and the original network is reproduced exactly at 1 mm. The conversion was applied to three networks differing only in kernel parameterization (a discrete voxel kernel and two continuous millimeter kernels) and to nnU-Net. With unconverted inference on 29 thick-slice glioma scans, the enhancing-tumor Dice of all three networks fell to at most 24.32%, including those with kernels defined in millimeters. With conversion, the Dice of native-grid inference was within 0.17-1.57 percentage points (pp) of that after isotropic resampling on these scans and within 2.52 pp in 362 external glioblastoma patients. The dependence of trained networks on voxel spacing therefore reflects the physical scale of the learned representation rather than the kernel design, and resampling recovers accuracy mainly by restoring this scale. Controlled simulations showed that image resampling and information lost during acquisition still changed the prediction after the scale was restored. Physical-space conversion therefore makes isotropic resampling optional for pretrained networks.",
-        "authors": [
-          "Rihui Zhang",
-          "Zhenyu Yang",
-          "Mengqi Lou",
-          "Xueling Zhang",
-          "Chulong Zhang",
-          "Pulin Sun",
-          "Feiyang Du",
-          "Zhifeng Wang",
-          "Fang-Fang Yin",
-          "Yi Yang"
-        ],
-        "published": "2026-12-22T17:40:44Z",
-        "pdf_url": "https://arxiv.org/pdf/2612.37565v1",
-        "score": 0.5776
-      },
-      {
-        "arxiv_id": "2612.40511",
-        "title": "NeuRadon: A Three-Stage Neural Operator for Multi-Geometry Sparse-View CT Reconstruction",
-        "abstract": "A central challenge in sparse-view computed tomography (CT) reconstruction is combining learned artifact reduction with the geometric adaptability of analytic filtered backprojection across diverse angular sampling rates, detector arrays, fields of view, and image matrix sizes. Existing dual-domain networks and neural operators typically collapse multichannel sinogram representations into a single-channel sinogram prior to a fixed analytic backprojection step, creating an information bottleneck between the projection and image domains. We propose NeuRadon, a three-stage neural operator for two-dimensional parallel-beam CT that extends operator learning directly to the backprojection step. Conditioned on a shared continuous representation of the scanning geometry, the projection-domain operator integrates adaptive ramp filtering, Fourier spectral mixing along the detector array, and local angular integration weighted by periodic quadrature to produce both filtered projections and multichannel sinogram features. At the core of NeuRadon, a geometry-conditioned backprojection operator combines analytic scalar backprojection with continuous multichannel feature aggregation over a local physical detector window. The image-domain operator then fuses the initial backprojected image, the backprojected feature maps, and a pixelwise angular coverage map via global spectral mixing and physically scaled spatial finite differences to estimate a residual refinement. Jointly trained with a single set of weights on LDCT, LoDoPaB-CT, and Mayo, NeuRadon consistently outperforms filtered backprojection and the Computed Tomography Neural Operator across all training geometries and generalizes directly to the unseen DeepLesion scanning geometry without fine-tuning, raising PSNR from 38.82 to 44.05 dB and reducing RMSE from 35.96 to 19.49 HU.",
-        "authors": [
-          "Hao Wang",
-          "Song Hou",
-          "Zhaoying Bian",
-          "Jianhua Ma",
-          "Dong Zeng"
-        ],
-        "published": "2026-12-24T07:45:15Z",
-        "pdf_url": "https://arxiv.org/pdf/2612.40511v1",
-        "score": 0.5739
-      },
-      {
-        "arxiv_id": "2612.37702",
-        "title": "Self-gated free-running 3-D zero-echo-time cardiac MRI in mice",
-        "abstract": "3-D cardiac MRI in mice often involves trade-offs between spatial resolution and acquisition time, requires careful acquisition planning, and may rely on invasive ECG needle electrodes. This study evaluated a free-running, self-gated, zero-echo-time approach for isotropic 3-D cardiac MRI in mice with minimal setup and planning and without external physiological gating. Adult C57BL/6JOlaHsd mice (n = 12) were imaged at 9.4 T using Multi-Band-SWeep Imaging with Fourier Transform (MB-SWIFT), a surface coil, and a spiral phyllotaxis trajectory incorporating navigator spokes sampled at 42.4 Hz. PCA separated cardiac and respiratory motion signals for retrospective end-expiratory gating and reconstruction of 12 cardiac phases. Navigator-derived cardiac timing was compared with concurrently recorded electrocardiography (ECG) in eight mice with usable recordings. The effect of twofold retrospective acceleration with compressed sensing reconstruction was assessed by comparing left ventricular volumes and ejection fraction with full-data reconstructions. Respiratory gating retained 68.5$\\pm$3.0% of acquired data for cardiac reconstruction. Navigator-derived cardiac peak timing and cycle duration had root-mean-square errors of 3.86 and 2.52 ms, respectively, relative to ECG. Cycle-duration comparison yielded an R$^2$ of 0.97 and a regression slope of 0.97. Mean end-diastolic volume, end-systolic volume, and ejection fraction were 49.4$\\pm$16.1 $\u03bc$L, 15.5$\\pm$7.4 $\u03bc$L, and 70.2$\\pm$6.6%, respectively, for full-data reconstructions, versus 48.6$\\pm$16.0 $\u03bc$L, 15.6$\\pm$7.9 $\u03bc$L, and 69.6$\\pm$7.6% for accelerated reconstructions. The proposed method enabled isotropic, self-gated, free-running 3-D cardiac MRI in healthy mice, with navigator-derived cardiac timing closely matching the partially dependent ECG reference.",
-        "authors": [
-          "Antti Aarnio",
-          "Iida R\u00e4ty",
-          "Elias Yl\u00e4-Herttuala",
-          "Mikko J. Nissi"
-        ],
-        "published": "2026-12-22T18:46:53Z",
-        "pdf_url": "https://arxiv.org/pdf/2612.37702v1",
-        "score": 0.5639
-      },
-      {
-        "arxiv_id": "2612.37721",
-        "title": "Development and Validation of an Ex Vivo Porcine Uterine Model for Hysteroscopic Myomectomy",
-        "abstract": "We developed an ex vivo porcine uterine model for hysteroscopic myomectomy and evaluated its anatomic, hysteroscopic, and biomechanical realism and potential utility for surgical training and device evaluation. We constructed the model using porcine stomach, bladder, and cervix with an embedded hydrogel fibroid. At a university research laboratory, six attending gynecologists and two fellows specializing in complex benign gynecology examined the model externally and hysteroscopically and completed a 15-item questionnaire using a 5-point Likert scale. We measured the dimensions and tensile properties of four models for comparison with published data on human uterine tissue. A majority of surgeons agreed or strongly agreed on 14 of 15 items, with unanimous agreement on 12. All eight agreed that the model realistically reproduced uterine anatomy, the hysteroscopic appearance of the cavity, tissue texture, tissue response to instruments, and fibroid consistency. Tissue color received the lowest agreement (4/8). All eight considered the model useful for surgical training and device evaluation. Median model dimensions (ranges) were 6.68 cm (6.21-6.87) in length, 10.41 cm (9.57-11.44) in width, 2.83 cm (2.50-3.25) in anteroposterior diameter, and 1.60 cm (1.52-1.69) in wall thickness. The models were wider than reported human uteri. At high strain, median Young's modulus was 346 kPa for the fibroid and 210 kPa for the uterine wall, yielding a stiffness ratio of 1.65. Despite differences in width and mechanical properties compared with human uteri, expert assessments support the model's potential use for hysteroscopic myomectomy training and device evaluation.",
-        "authors": [
-          "Alejandro O. Chara",
-          "Sara E. Purdue",
-          "Elizabeth R. Lucas",
-          "Robert J. Webster",
-          "Lara F. Harvey"
-        ],
-        "published": "2026-12-22T18:55:08Z",
-        "pdf_url": "https://arxiv.org/pdf/2612.37721v1",
-        "score": 0.5459
       }
     ]
   },
   "Semiconductors": {
-    "pulled": 30,
+    "pulled": 10,
     "retained": 8,
     "papers": [
-      {
-        "arxiv_id": "2612.40147",
-        "title": "Electrostatic Gating and Contact Effects on Band Alignment and Trion Transfer across Mixed-Dimensional Interfaces",
-        "abstract": "Mixed-dimensional heterostructures combining one-dimensional (1D) and two-dimensional (2D) materials provide a platform for engineering interfacial excitonic processes and optoelectronic properties. In carbon nanotube (CNT)/WSe$_2$ heterostructures, efficient exciton and trion transfer from WSe$_2$ to CNTs has been demonstrated, yet the photoluminescence (PL) response of the WSe$_2$ donor, the roles of electrostatic gating, and interfacial doping remain unclear. Here, we investigate exciton and trion transfer in CNT/WSe$_2$ heterostructures using hyperspectral PL imaging and gate-dependent PL spectroscopy, providing simultaneous access to the optical responses of the donor WSe$_2$ and acceptor CNTs under controlled electrostatic conditions. Hyperspectral PL imaging shows pronounced quenching of the WSe$_2$ emission at the CNT interface. Spectral analysis reveals that trions are quenched more strongly than excitons, pointing to more efficient trion transfer. Through electrostatic gating measurements, we find that the charge-neutrality point of the CNT E$_{11}$ emission is shifted toward positive gate voltages. Given the p-type transport characteristics of WSe$_2$, we attribute this shift to hole doping of the CNTs through interfacial charge transfer. Comparison of heterostructures with and without electrodes reveals that contact-induced charge transfer substantially modifies the electrostatic landscape in CNT/WSe$_2$, switching the band alignment between type-I and type-II. The electrodes therefore act not only as electrical contacts but also as a means of tuning interfacial processes in low-dimensional heterostructures. These findings establish a comprehensive picture of exciton and trion transfer across the 1D-2D interface, highlighting interfacial doping and contact engineering as key strategies for controlling the optoelectronic properties of mixed-dimensional heterostructures.",
-        "authors": [
-          "Ufuk Erkilic",
-          "Nan Fang",
-          "Chee Fai Fong",
-          "Yih-Ren Chang",
-          "Yuichiro K. Kato"
-        ],
-        "published": "2026-12-24T01:23:51Z",
-        "pdf_url": "https://arxiv.org/pdf/2612.40147v1",
-        "score": 0.6998
-      },
-      {
-        "arxiv_id": "2612.40006",
-        "title": "Electric-Field Control of Band Alignment in Graphene-Bilayer Silica Heterostructure",
-        "abstract": "We investigate the structural and electronic properties of a van der Waals heterostructure composed of graphene and crystalline hexagonal bilayer silica using first-principles calculations based on hybrid density functional theory. The equilibrium structure exhibits an interlayer separation of approximately 3.3 $\u00c5$ and a binding energy of $-32$ meV per carbon atom. The constituent layers largely preserve their characteristic electronic properties upon contact, with graphene retaining its Dirac-like dispersion and bilayer silica exhibiting a wide electronic gap of approximately 7.25 eV. We demonstrate that an external electric field applied perpendicular to the interface provides substantial control over the relative alignment of the electronic states. Negative fields progressively reduce the electron injection barrier, which approaches zero at $-10$ V nm$^{-1}$, indicating a nearly barrier-free band alignment. Under positive fields, the relative ordering of the Fermi-referenced electron and hole band-edge separations reverses between $+6$ and $+7$ V nm$^{-1}$. The applied field also modifies the separation between the silica-derived band edges, revealing an electronic response beyond a simple rigid band shift. Charge-density and Bader analyses further reveal field-induced polarization and a polarity-dependent electron transfer from graphene to silica. These findings establish electrostatic control of band alignment and injection barriers in weakly coupled graphene--silica heterostructures, providing a distinct perspective from the hybridization-driven electronic behavior reported for experimentally synthesized glaphene.",
-        "authors": [
-          "Gabriel H. Perin",
-          "Danilo P. Kuritza",
-          "Jos\u00e9 E. Padilha",
-          "Renato B. Pontes"
-        ],
-        "published": "2026-12-23T21:34:10Z",
-        "pdf_url": "https://arxiv.org/pdf/2612.40006v1",
-        "score": 0.6665
-      },
-      {
-        "arxiv_id": "2612.40237",
-        "title": "Surface Doping Driven Electronic Modulation and Charge Transfer in P3HT/Biphenylene Hybrid Heterostructures",
-        "abstract": "Hybrid heterostructures provide a promising approach to controlling charge transfer and tailoring the electronic properties of conjugated polymers for photovoltaic applications. In this work, density functional theory calculations are used to examine the effects of alkali-metal and halogen functionalization on poly(3-hexylthiophene) (P3HT) / carbon biphenylene network (CBPN) heterostructures. The results show that alkali metals donate electrons to P3HT, giving rise to n-type behavior, while halogens withdraw electrons and promote p-type character. Among the investigated elements, Li produces the strongest charge donation, whereas F exhibits the strongest adsorption among the halogens. Calculations with multiple functionalizing atoms reveal different responses to increasing coverage such that charge donation per Li atom decreases, while F maintains a nearly constant charge withdrawal of approximately 0.6 e per atom. A particularly important finding is that doping can significantly modify charge redistribution across the P3HT/CBPN interface. Li functionalization leads to a total charge donation of approximately 0.9 e, with about 0.3 e transferred to the CBPN layer per atom. This additional pathway for interfacial charge transfer is absent in the pristine heterostructure and could promote charge separation and transport across the interface, with potential benefits for photovoltaic performance. In contrast, F-induced charge withdrawal takes place almost entirely within the P3HT layer. Band structure and projected density of states calculations further reveal how functionalization modifies the electronic structure of these systems. Overall, the results highlight the role of atomic doping in controlling interfacial charge transfer and suggest a route for tailoring charge redistribution in polymer-based heterostructures for photovoltaic and optoelectronic applications.",
-        "authors": [
-          "Ali Kumralba\u015f",
-          "Can \u00c7oruh",
-          "Somayyeh Alidoust",
-          "V. Ongun \u00d6z\u00e7elik"
-        ],
-        "published": "2026-12-24T03:26:56Z",
-        "pdf_url": "https://arxiv.org/pdf/2612.40237v1",
-        "score": 0.6589
-      },
-      {
-        "arxiv_id": "2612.40186",
-        "title": "Sub-picosecond carrier relaxation in polar semiconductors driven by the coupling between cooling and trapping dynamics: fundamentals and experimental observations",
-        "abstract": "Carrier relaxation in polar semiconductors on sub-picosecond timescales is typically attributed to carrier cooling, trapping at structural defects or impurities, Auger recombination, Auger exciton-exciton annihilation, or Auger carrier capture by defects. Despite the variety of interpretations, such short relaxation times remain a subject of debate in the field of ultrafast spectroscopy. Here, within the framework of ultrafast transient absorption (TA) spectroscopy, we examine all aspects of carrier relaxation in polar semiconductors, including thermalization and cooling, defect trapping, and recombination within the ABC model. We conclude that at high trap concentrations (>1020 cm-3), electron relaxation on sub-picosecond timescales is determined by the coupling between their cooling and trapping dynamics. The existence of this coupling means that electron capture can occur at any energy during the cooling process, as well as at any energy within the energy band formed by the traps. The discrete nature of energy changes in such processes leads to the formation of independent (parallel) electron capture channels. Although each channel facilitates relaxation on a picosecond timescale, decay on a sub-picosecond timescale occurs through the simultaneous action of all channels. The decay time of the TA signal decreases as the number of actual capture channels increases, and, consequently, as either the excess electron energy or the electron density rises.",
-        "authors": [
-          "Yuri D. Glinka"
-        ],
-        "published": "2026-12-24T02:18:46Z",
-        "pdf_url": "https://arxiv.org/pdf/2612.40186v1",
-        "score": 0.6408
-      },
-      {
-        "arxiv_id": "2612.40042",
-        "title": "Influence of Spatially Correlated Disorder on Topological Phase Transitions and Edge-State Transport in Two-Dimensional Chern Insulators",
-        "abstract": "We investigate Gaussian-correlated scalar disorder in the two-dimensional Qi--Wu--Zhang (QWZ) Chern insulator using spectral, topological, and transport calculations. Clean-limit benchmarks reproduce analytical band gaps, Chern numbers, and ribbon edge modes. A validated Gaussian field generator preserves the ensemble variance, although the uniform potential component accounts for substantial disorder power on small periodic lattices. A survey of 2304 disordered Hamiltonians on $L=12,16$ tori finds that increasing correlation length suppresses disorder-induced nontrivial Bott indices near an initially trivial mass and can favor their retention near an initially topological mass. Transport and bond-current calculations on the same 6144 disordered open devices distinguish enhanced transmission from boundary confinement. In a $40\\times20$ device, increasing $\u03be/a$ from zero to four reduces mean dimensionless conductance from $0.704$ to $0.234$ at $m/t=-2.2$, $W/t=1$, but increases it from $0.323$ to $0.594$ at $m/t=-1$, $W/t=2$. In the latter case, the conditional boundary concentration of absolute longitudinal current changes only from $0.208$ to $0.228$, near the uniform-profile reference $0.2$. These finite-device results distinguish correlation-enhanced transmission from restoration of clean edge confinement, without establishing a thermodynamic phase boundary or mobility gap.",
-        "authors": [
-          "Zoran Milosavljevic"
-        ],
-        "published": "2026-12-23T22:27:15Z",
-        "pdf_url": "https://arxiv.org/pdf/2612.40042v1",
-        "score": 0.6386
-      },
-      {
-        "arxiv_id": "2612.40179",
-        "title": "Electrostatic magic for flat-band regeneration in rhombohedral graphene",
-        "abstract": "Flat electronic bands can originate from lattice geometry, moire reconstruction or electronic interactions. Here we demonstrate a distinct route through electrostatic reconstruction in rhombohedral graphene. Combining angle-resolved photoemission spectroscopy with self-consistent full-band calculations, we find that one-sided electrostatic detuning increases the dispersion of the native surface flat band while generating a new low-dispersion band from interlayer-hybridized states. Electrostatic detuning reorganizes the orbital character and rebalances competing surface- and bulk-directed kinetic processes, suppressing the leading momentum dependence. The reconstructed band remains narrow over a finite momentum range, with enhanced band-centered spectral concentration and substantial momentum-dependent redistribution of its layer character. Increasing the graphene thickness generally extends the low-dispersion momentum range and reduces the characteristic energy excursion, reflecting the role of the extended interlayer kinetic network. Our findings establish electrostatic reconstruction as a route to flat-band engineering without modifying the underlying crystal lattice.",
-        "authors": [
-          "Hao Zhong",
-          "Shixiang Lin",
-          "Anqi He",
-          "Peihang Li",
-          "Xingzhe Wang",
-          "Shuming Yu",
-          "Dingkun Qin",
-          "Nan Xu"
-        ],
-        "published": "2026-12-24T02:11:49Z",
-        "pdf_url": "https://arxiv.org/pdf/2612.40179v1",
-        "score": 0.6293
-      },
       {
         "arxiv_id": "2612.41027",
         "title": "Thermoelectric Transport and Fano Resonance in a Quantum Dot Coupled to Majorana Zero Modes",
@@ -1235,50 +1041,108 @@
         "published": "2026-12-24T11:12:37Z",
         "pdf_url": "https://arxiv.org/pdf/2612.40787v1",
         "score": 0.6187
+      },
+      {
+        "arxiv_id": "2612.41265",
+        "title": "The coherent layer breathing mode modulates exciton hybridization in a moir\u00e9 heterobilayer",
+        "abstract": "Moir\u00e9 superlattices in transition metal dichalcogenide (TMD) heterostructures provide a versatile platform for engineering correlated quantum phases and hybridized excitons. While twist-angle engineering and electrostatic gating enable static control of exciton hybridization, its manipulation on ultrafast timescales remains largely unexplored. Here, we employ broadband transient reflectivity spectroscopy to investigate the ultrafast response of high-energy moir\u00e9-hybridized B excitons in $\\text{MoSe}_2/\\text{WS}_2$ heterostructures. For a small interlayer twist-angle ($1.8^\\circ$), we observe strong, long-lived coherent oscillations at $\\sim 0.61\\text{ THz}$, which we identify as the layer breathing mode (LBM), modulating the hybridized interlayer exciton signal by up to $\\sim 25\\%$. No corresponding oscillations are observed in a $12^\\circ$ heterobilayer. Remarkably, spectrally resolved amplitude and phase measurements reveal oppositely directed energy shifts of the predominantly intralayer and interlayer exciton branches, providing a distinctive spectroscopic signature of the periodic modulation of excitonic level repulsion. Microscopic zone-folding calculations reproduce the opposite shifts when the van der Waals gap and interlayer tunnelling strength are varied, linking the observed spectral dynamics to a periodic modulation of exciton hybridization by the LBM. Analysis of the phase of the oscillations shows that the optical pump induces an initial compression of the heterobilayer. These results identify a microscopic mechanism linking coherent interlayer lattice motion to exciton hybridization and suggest a route towards all-optical control of moir\u00e9 excitons on ultrafast timescales.",
+        "authors": [
+          "Armando Genco",
+          "Charles J. Sayers",
+          "David A. Ruiz-Tijerina",
+          "Alessandro Baserga",
+          "Charalambos Louca",
+          "Xuerong Hu",
+          "Daniel J. Gillard",
+          "Astrid Weston",
+          "Matthew J. Hamer",
+          "Kenji Watanabe",
+          "Takashi Taniguchi",
+          "Daniel Wolverson",
+          "Roman Gorbachev",
+          "Giulio Cerullo",
+          "Alexander I. Tartakovskii",
+          "Stefano Dal Conte"
+        ],
+        "published": "2026-12-24T17:06:58Z",
+        "pdf_url": "https://arxiv.org/pdf/2612.41265v1",
+        "score": 0.6062
+      },
+      {
+        "arxiv_id": "2612.41092",
+        "title": "Lattice-preserving polarization rotation in $\u03b2''$-In$_2$Se$_3$ under electric field and interlayer sliding",
+        "abstract": "A direct current along the layers of ferroelectric $\u03b2''$-In$_2$Se$_3$ rotates its polarization, creates sliding faults and finally turns the crystal amorphous. Which part of the crystal yields first, and whether the lattice is damaged at that stage, remains unclear. We study this first step with density functional theory and with molecular dynamics based on a machine-learning potential validated for this phase. We apply an in-plane electric field or slide the layers past each other, and we compare the free crystal with one whose central Se atoms are held in place. The uniform polar state assigned to the experiment is a saddle point between two states with alternately tilted polarization. When these atoms are held, the energy dissipated in each sliding period disappears, and the barrier for sliding along $\\langle 11\\bar{2}0\\rangle$ rises. Under both drives, the central Se atoms move first and the polarization rotates, while the In lattice remains ordered at and above the drives that turn the polarization. Locking the central Se atoms to the neighboring In planes removes most of the work done by the field, and the lattice still remains ordered. In a defect-free crystal under uniform drive, polarization rotation in $\u03b2''$-In$_2$Se$_3$ therefore precedes damage to the lattice and leaves the lattice intact.",
+        "authors": [
+          "Rong-Hao Shi"
+        ],
+        "published": "2026-12-24T15:05:04Z",
+        "pdf_url": "https://arxiv.org/pdf/2612.41092v1",
+        "score": 0.6034
+      },
+      {
+        "arxiv_id": "2612.41166",
+        "title": "Mesoscopic irreversible thermodynamics: Microscopic foundations, macroscopic correspondence, and tests of coherent dynamics",
+        "abstract": "Canonical commutation relations and a dimensionless quantization coefficient were introduced as postulates in an earlier formulation of mesoscopic irreversible thermodynamics. We investigate their microscopic foundations, physical interpretation, and experimental consequences. First, calibrated quantum Brownian observables and collective fluctuation limits realize the canonical algebra under stated conditions. A quadratic tracer-reservoir model also recovers classical irreversible transport in a sequential limit. Second, equilibrium current correlations and finite molecular momentum transfers determine the material - and preparation-dependent coefficient $\u03b2_T$. In a nonlinear dressed band, collisional and dc-response calibrations give $\u03b2_T\\simeq3.08\\times10^{-4}$ but differ by $0.0218\\%$. Third, canonical uncertainties and thermodynamic uncertainty relations constrain different observables. Their coexistence is demonstrated in models with specified hypotheses. Fourth, we identify the coherent entropy-rate operator with calibrated kinetic energy in the Brownian model, establish its relation to the formal time derivative, and distinguish its spectral spacings from measurable reservoir heat exchange. The symmetric and skew parts of the transport tensor have different geometrical and dynamical roles; the microscopic identification of the local skew tensor remains open. Finally, the coherent equation predicts a vanishing fourth finite difference under canonical force translations. A conventional nonlinear band instead gives an ideal interferometric phase of $-1.37$ rad in 10 ms. With independent sector and force calibration, this provides a quantitative test of the proposed closure. The results connect the earlier mesoscopic postulates to microscopic transport and identify conditions under which their physical content can be tested.",
+        "authors": [
+          "Giorgio Sonnino"
+        ],
+        "published": "2026-12-24T15:55:31Z",
+        "pdf_url": "https://arxiv.org/pdf/2612.41166v1",
+        "score": 0.5984
+      },
+      {
+        "arxiv_id": "2612.41167",
+        "title": "Nanoscale imaging of the domain wall strain tensor in a uniaxial ferroelectric",
+        "abstract": "LiNbO3 is a uniaxial ferroelectric of technological importance, particularly in photonics. Domains and domain walls play a key role in its functionality. The strain field in ferroelectric domains and in the vicinity of ferroelectric domain walls in a periodically poled congruent LiNbO3 crystal was imaged by high-resolution scanning X-ray diffraction microscopy measuring three non-collinear Bragg reflections. The obtained spatially resolved strain tensor components and rotation tensor components visualize the deformation of the lattice of few 10-5 and few 10-5 radians, respectively, in a range of about 250 nm in the vicinity of the domain walls. The inhomogeneous strain fields likely originate from the accumulation of defects and defect clusters and the internal domain wall structure, which induce local charging and thus an internal electric field of the order of 3.3 kV/mm.",
+        "authors": [
+          "Edoardo M. Zatterin",
+          "St\u00e9phane Labat",
+          "Dong Jik Kim",
+          "Catherine Dubourdieu",
+          "Olivier Thomas",
+          "Tobias U. Sch\u00fclli",
+          "Thomas W. Cornelius"
+        ],
+        "published": "2026-12-24T15:55:47Z",
+        "pdf_url": "https://arxiv.org/pdf/2612.41167v1",
+        "score": 0.5877
+      },
+      {
+        "arxiv_id": "2612.40804",
+        "title": "Quantum Geometric Bound in 3D Class-AII Topological Insulators",
+        "abstract": "In two dimensions, both the Chern number and the $\\mathbb{Z}_2$ invariant of time-reversal-invariant insulators impose lower bounds on the integrated quantum metric. In higher dimensions, approaches based on K\u00e4hler geometry and calibrated geometry have established quantum volume bounds for a wide range of topological phases. However, these approaches cannot be directly applied to the strong $\\mathbb{Z}_2$ topology of three-dimensional time-reversal-invariant insulators. Here we establish a lower bound on the quantum volume of three-dimensional class-AII insulators with two valence and two conduction bands, $\\mathcal{V}_Q\\geq(\u03c0^2/\\sqrt{2})\\,\u03bd_0$, where $\u03bd_0\\in\\{0,1\\}$ denotes the strong $\\mathbb{Z}_2$ topological invariant. We demonstrate that the bound can be saturated and further extend it to a class of axion insulators.",
+        "authors": [
+          "Wenyun Wu",
+          "Zhongbo Yan"
+        ],
+        "published": "2026-12-24T11:22:30Z",
+        "pdf_url": "https://arxiv.org/pdf/2612.40804v1",
+        "score": 0.5673
+      },
+      {
+        "arxiv_id": "2612.40801",
+        "title": "Continuous twist engineering of moir\u00e9 photonic bilayers",
+        "abstract": "Moir\u00e9 superlattices provide a powerful route to engineer photonic dispersions, but experiments have largely relied on static, fixed twist angles. Here, we introduce a platform for continuous twist control of moir\u00e9 photonic crystals, in which two photonic crystal slabs are brought into contact and their relative twist angle is continuously varied while the optical response of the bilayer is monitored in situ. Reflection spectroscopy reveals a rich landscape of optical resonances that disperse, cross and reorganize with twist angle. A momentum-folding model links the measured resonance landscape to the underlying photonic dispersion and identifies contributions from multiple moir\u00e9 reciprocal shells, showing that the moir\u00e9 superlattice acts as a continuously tunable momentum coupler. Near alignment, the response becomes strongly registry-dependent, consistent with quasi-bound states in the continuum activated by lateral displacement. These results establish continuous twist control as a practical experimental degree of freedom for moir\u00e9 photonics and provide a versatile route to reconfigurable nanophotonic devices",
+        "authors": [
+          "Rafael Luque Merino",
+          "Nicol\u00f2 Galizia",
+          "Juan J. Alvarez-Serrano",
+          "Thomas Pucher",
+          "Juan Ram\u00f3n Deop-Ruano",
+          "Alejandro Manjavacas",
+          "\u00c1lvaro Blanco",
+          "Andres Castellanos-Gomez"
+        ],
+        "published": "2026-12-24T11:20:53Z",
+        "pdf_url": "https://arxiv.org/pdf/2612.40801v1",
+        "score": 0.5491
       }
     ]
   },
   "Embedded Systems": {
-    "pulled": 30,
-    "retained": 8,
+    "pulled": 6,
+    "retained": 6,
     "papers": [
-      {
-        "arxiv_id": "2612.38223",
-        "title": "Codelets: One Source for Device-Side Asynchronous Execution and Synchronous Fallback",
-        "abstract": "CUDA-like languages make data-parallel kernels convenient, but their conventional asynchronous interface is host-driven: host code launches kernels and enqueues memory operations into streams, records events, and synchronizes at an appropriate boundary. When a device-resident controller discovers fine-grained work dynamically, conventional device-side control code is commonly synchronous; applications that need an asynchronous task model on the device typically introduce a custom task runtime and manage task descriptors and argument storage explicitly. This paper presents codelets, an extension to a CUDA-like heterogeneous C/C++ model that introduces an asynchronous __codelet__ function kind. A designated device-resident controller thread executing ordinary device control code dispatches codelets with explicit dependence handlers, constructing a device-resident dependency graph, and later joins it through ac_start, which completes the graph work required by its selected handler and reconnects codelet execution to the controller's synchronous control flow. Compiler-generated stubs marshal arguments from a synchronous activation record into a runtime-managed invocation context and reconstruct them at the codelet entry. The same source can also execute synchronously, subject to data-race and side-effect restrictions. We present the programming model, its argument transfer and control-flow correctness discipline, its extension to multiple controllers, and the implementation support needed to realize it.",
-        "authors": [
-          "Jiangning Liu",
-          "Hao Liu"
-        ],
-        "published": "2026-12-23T03:11:59Z",
-        "pdf_url": "https://arxiv.org/pdf/2612.38223v1",
-        "score": 0.6738
-      },
-      {
-        "arxiv_id": "2612.39325",
-        "title": "Making Heterogeneity Count: Agentic Design-Space Exploration for AI and HPC Systems",
-        "abstract": "AI-HPC systems increasingly integrate diverse accelerators, including GPUs, SRAM-based dataflow processors, wafer-scale engines, and RISC-V accelerators, connected through vendor-specific scale-up links and competing scale-out networks. However, when does such heterogeneity improve performance under an equal-power budget, and how sensitive are conclusions to modeling fidelity? We develop a constraint-aware analytical evaluator that captures vendor-specific connectivity restrictions, inter-partition transfer costs, resource sharing across serving phases, latency targets, and wafer-scale decoding performance calibrated against published measurements. Our results show modeling fidelity can fundamentally change architectural conclusions. The estimated same-generation advantage of the best heterogeneous configuration drops from 34% under a simplified evaluator to just 1.3% under the full model. Similarly, a previously reported 1.93x result decreases to 1.70x, below the 1.72x achieved by a homogeneous B200 platform. Benefits of heterogeneity are workload-dependent. Pairing an FP64 GPU solver with a wafer-scale surrogate accelerates coupled AI+HPC workloads by 1.5-2.8x, while combining GPU prefill with wafer-scale decoding improves LLM serving by 1-4%. In contrast, training and FP64-intensive kernels perform best on homogeneous systems using their most suitable accelerator. Sensitivity analysis identifies per-layer wafer-scale decoding latency as critical: large wafer-scale partitions can deliver 19% gain or incur 10% loss. Across 118 LLM agent runs and three stochastic baselines, strong planners identify configurations within 1% of the homogeneous optimum in fewer than 50 evaluations, matching Bayesian optimization, while weaker planners terminate prematurely. These findings highlight the importance of workload-aware, constraint-aware modeling for evaluating heterogeneous AI-HPC architectures.",
-        "authors": [
-          "Kashyap Manjusha",
-          "Murali Emani"
-        ],
-        "published": "2026-12-23T15:17:34Z",
-        "pdf_url": "https://arxiv.org/pdf/2612.39325v1",
-        "score": 0.662
-      },
-      {
-        "arxiv_id": "2612.38323",
-        "title": "EvoFFT: Evolutionary Multi-Objective Design Space Exploration of Mixed-Precision FFT Architectures for RISC-V Systems",
-        "abstract": "As edge-computing demands increasingly dense on-chip digital signal processing (DSP) acceleration, navigating the trade-offs among precision, power dissipation, silicon area, and latency presents a massive design space intractable for manual optimization. This paper presents EvoFFT, an automated system-level design space exploration (DSE) framework for mixed-precision Fast Fourier Transform (FFT) processors using the NSGA-II algorithm. We have developed a closed-loop pipeline comprising a parameterized hardware template compiler, an Icarus Verilog simulation wrapper for Signal-to-Quantization-Noise Ratio (SQNR) evaluation, and a dual physical synthesis chain (Yosys+OpenROAD and Xilinx Vivado) for precise area, power, and timing extraction. The template dynamically explores multi-stage precision scaling between FP4 (E2M1) and FP8 (E4M3) formats. Driven by multi-objective cost functions, EvoFFT autonomously converges upon a non-dominated front over the evaluated space of optimized cores across transform lengths. Its efficacy is shown by integrating a 256-point Pareto-optimal core into a RISC-V SoC. This work shifts from static design to automated hardware-software co-synthesis.",
-        "authors": [
-          "Shaivi Nandi",
-          "H. Rohan Kamath",
-          "Madhav Rao"
-        ],
-        "published": "2026-12-23T04:52:25Z",
-        "pdf_url": "https://arxiv.org/pdf/2612.38323v1",
-        "score": 0.6366
-      },
       {
         "arxiv_id": "2612.40697",
         "title": "DeRTL: Decoupling Design Reasoning from Implementation for Agentic RTL Generation",
@@ -1294,60 +1158,88 @@
         "score": 0.6276
       },
       {
-        "arxiv_id": "2612.39210",
-        "title": "CRAMER: Low-power CNN-based Hardware Design for Real-time EMG-based Hand Gesture Recognition",
-        "abstract": "This work presents CRAMER, an energy-efficient Convolutional Neural Network (CNN)-based hardware accelerator for real-time hand gesture recognition using multi-channel sEMG signals on wearable edge devices. The proposed streaming 1D CNN architecture is optimized for low-power and resource-constrained environments. Implemented in TSMC 65nm technology, the accelerator achieves 95.49% classification accuracy while supporting scalable operation across different frequency ranges for energy-efficient deployment. Post-synthesis results demonstrate low-latency operation with milliwatt-level power consumption, enabling up to 542.82 hours of continuous operation on a 300 mAh battery. Compared with existing approaches, CRAMER provides a balanced trade-off between accuracy, latency, and energy efficiency, outperforming Spiking Neural Network(SNN) based designs and achieving comparable accuracy to Quantized Depthwise Separable Convolutional Neural Network (QDS-CNN) architectures with significantly lower power consumption.",
+        "arxiv_id": "2612.40755",
+        "title": "A 28nm Tactile-to-Control Processor Enabling 4.6-ms, 1.4-mJ/Loop Agile Reaction for Scalable Dexterous-Hand Sensing",
+        "abstract": "This work presents a 28nm tactile-to-control processor for low-latency reaction with scalable dexterous-hand sensing, supporting vision-based and taxel-array inputs. It features morphology-aware pruning for 1kHz contact monitoring, reconfigurable streaming-to-sparse dataflow reducing on-chip buffering by 3.3$\\times$, and QP-based force control with linear-scale latency. The prototype achieves a 4.6ms, 1.4mJ tactile-to-control reaction at 0.9V/520MHz, delivering 62$\\times$ higher energy efficiency than a flagship AI MCU.",
         "authors": [
-          "Kamal Sai Malla",
-          "Pradhuman Singh",
-          "Madhuri Nissankararao",
-          "Swarnima",
-          "Debayan Das"
+          "Shuyuan Zhang",
+          "Zizhu Chen",
+          "Tengxun Ye",
+          "Yuan Yin",
+          "Yixuan Li",
+          "Hanqing Lu",
+          "Keyu Guo",
+          "Huazhong Yang",
+          "Yongpan Liu",
+          "Jiancheng Lai",
+          "Hongyang Jia"
         ],
-        "published": "2026-12-23T14:37:04Z",
-        "pdf_url": "https://arxiv.org/pdf/2612.39210v1",
-        "score": 0.6212
+        "published": "2026-12-24T10:55:09Z",
+        "pdf_url": "https://arxiv.org/pdf/2612.40755v1",
+        "score": 0.593
       },
       {
-        "arxiv_id": "2612.38614",
-        "title": "LoopSlice-CIM: Cross-Loop Incremental Compute-in-Memory for Looped LLMs",
-        "abstract": "Deploying reasoning-capable large language models (LLMs) at the edge demands compact parameter counts. Looped LLMs reduce model size by reusing one shared block across 3-32 passes per token, with deeper loops scaling multi-step reasoning without adding weights. Because each pass applies the same weights to refine one token's hidden state, looped LLMs exhibit high weight reuse and cross-loop correlation suited to digital compute-in-memory (CIM) acceleration. On edge SRAM-CIM chips, however, on-chip storage cannot hold a 0.6B-3.5B shared block; during batch-1 decoding in this weight-streamed regime, intermediate projections evict one another, forcing off-chip DDR4 weight reads and 96 B macro reprogramming on every pass. We propose LoopSlice-CIM, an incremental streamed-CIM architecture that exploits cross-loop state evolution to combine column activation deltas and 4-bit low-bit response reuse on one W8 DDR4 layout and a shared front end. For deep-loop models with converging states, its joint (column-and-bit) mode cuts 32-loop Huginn-3.5B request latency by 35.7% and decode latency by 40.1% over dense W8 CIM, while outperforming bit-only reuse in both latency and energy. On shallow-loop models (Ouro, ARLoop, Huginn-M) with larger state jumps, the same hardware falls back to bit-exact column slicing with zero quantization error. In Nangate45 at 200 MHz, the shared front end cuts synthesis area by 43.7% and fits post-route within the original area budget. We further analyze how write-port expansion and 32-row page boundaries constrain streamed-CIM speedup, and show that a 512 KiB history buffer captures most full-history gains.",
+        "arxiv_id": "2612.40881",
+        "title": "NDGuard: Detecting and Fixing LLM Inference Nondeterminism on Edge NPUs",
+        "abstract": "On-device language-model agents assume that greedy decoding is deterministic, so the same prompt on the same device should always return the same answer. We show that this assumption fails silently on mobile NPUs. On Qualcomm's Hexagon NPU, across three chip generations and three inference runtimes, identical requests return different answers with no reported error, while the NPUs of four other vendors, the CPUs and the GPUs repeat exactly under the same tests. The variation is most common in ordinary agent use, where long prompts run back to back and the chip warms up, but rarely shows up in a short test on a cool chip. On a Snapdragon 8 Elite, ten identical GSM8K passes scored anywhere from 13% to 63%, so a single pass would misrank two configurations 10 points apart in 37% of comparisons. The changed answers are not random, since the same few alternatives return across days and chips. Through controlled ablations we trace the variation in llama.cpp to a timing race at two hand-offs inside the NPU's matrix multiply. A one-line fix removes it on all three NPU generations and returns the model's own answer at 6-10% extra latency on typical prompts (up to 20% on long ones). For runtimes whose code cannot be changed, a risk model predicts from chip temperature when answers are likely to change, and NDGuard, a drop-in proxy, detects a change while it happens by sending one of the application's own prompts twice and then applies a remedy. With the fix, every one of a monitoring agent's 3,560 steps repeated exactly. We release the fixes, NDGuard and a 30-minute stress test for checking any device at https://github.com/Shub-amG-upta/ndguard.",
         "authors": [
-          "Junyi Chen"
+          "Shubham Gupta",
+          "Gagan Adithya Reddy",
+          "Aarav Muni",
+          "Pranav Gangwal",
+          "Aryama V Murthy",
+          "Priyesh Shukla"
         ],
-        "published": "2026-12-23T08:54:16Z",
-        "pdf_url": "https://arxiv.org/pdf/2612.38614v1",
-        "score": 0.6192
+        "published": "2026-12-24T12:18:36Z",
+        "pdf_url": "https://arxiv.org/pdf/2612.40881v1",
+        "score": 0.579
       },
       {
-        "arxiv_id": "2612.38243",
-        "title": "DynAI: Coupled Dynamic Behavior Synthesis for Frontier LLM System Simulation",
-        "abstract": "Frontier large language models (LLMs) rely on four coupled input- and state-dependent dynamic mechanisms: Mixture-of-Experts (MoE) routing, cross-request Prefix KV reuse, Dynamic Sparse Attention page selection, and Speculative Decoding (SpecDec) with uncertain draft acceptance. Existing system simulators either omit these behaviors via static uniform abstractions or model them as decoupled per-token histograms, causing severe inaccuracies in load balance, memory bandwidth, and tail latency that distort architectural decisions. Collecting hardware traces on datacenter GPU clusters is equally impractical: frontier models evolve rapidly, and hardware-bound traces cannot transfer to unbuilt hardware. We present DynAI, a two-stage extract-then-synthesize framework that decouples hardware-independent model behavior from hardware-specific timing backends for end-to-end 4D dynamic simulation. Guided by an empirical study revealing sharp sensitivity asymmetries across quantization, on- vs. off-policy sampling, and rejected draft tokens, DynAI-Extract acquires compact coupled calibration pools from models up to 671B parameters on consumer 24 GB GPUs via $O(N)$ fused sparse-attention kernels and layer-streaming execution. DynAI-Synth then calibrates a lightweight, conditionally coupled generative model that synthesizes million-token traces on CPUs at up to 318K tok/s, driving a stack-configurable multi-GPU HBM and High-Bandwidth Flash (HBF) simulator through DynAI-Bridge without re-running the LLM. Across four frontier MoE models up to 671B parameters, DynAI cuts multi-GPU Expert-Parallel P99 step-latency error on pure-HBM clusters from -44.2% (uniform) and -11.9% (decoupled histograms) to -2.3%, while preserving 100% hardware-configuration ranking fidelity in tiered HBM-HBF design space exploration (DSE).",
+        "arxiv_id": "2612.40742",
+        "title": "SpectraSim: Characterizing and Modeling Modern GPU Ray-Tracing Architectures",
+        "abstract": "Modern GPUs split ray tracing between programmable shaders and fixed-function traversal hardware, where APIs leave hit-feedback timing and internal resource sharing unspecified. We present a model-guided reverse-engineering framework that uses competing timing models to design paired probes, and apply it to build SpectraSim, a cycle-level microarchitectural simulator for the NVIDIA L40. On the L40, our probes uncover grouped candidate delivery after a hit, asymmetric interference across paired SMs, TPC-shared 16-entry node and leaf L0 caches with clockwise Ring-NMRU replacement, 7-bit virtual-address XOR dual-L1 routing, requester-dependent opacity micromap reuse, and nonlinear live-state overheads in shader execution reordering. SpectraSim couples native SM89 shader replay with execution-driven traversal of GPU-built BVHs so reported hits prune pending work in closed loop. On the procedural WKND scene, SpectraSim matches the exact hardware instance-test sequence for 3,883 of 4,096 rays, versus 2,096 for Vulkan-Sim 2.0. Across seven public LumiBench scenes (64^2--256^2), it achieves 100% per-ray hit/miss agreement and 6.72% warm dispatch-time MAPE on the six non-WKND scenes (9.54% across all seven, versus 59.51% and 53.89% for L40-scaled Vulkan-Sim 2.0) while simulating 6--20x faster at 256^2. It further achieves 10.68% warm MAPE across 46 controlled configurations, lowers warm material-streaming MAPE from 49.85% to 19.28% via 48-slice 96 MiB L2 modeling, and selects the faster design in two callback-tradeoff experiments where active-width tables reverse both decisions.",
         "authors": [
-          "Zhuoyuan Yang",
-          "Zengshi Wang",
           "Wenbin Liao",
+          "Zengshi Wang",
+          "Zhuoyuan Yang",
+          "Chao Fu",
           "Jun Han"
         ],
-        "published": "2026-12-23T03:26:28Z",
-        "pdf_url": "https://arxiv.org/pdf/2612.38243v1",
-        "score": 0.613
+        "published": "2026-12-24T10:45:31Z",
+        "pdf_url": "https://arxiv.org/pdf/2612.40742v1",
+        "score": 0.5766
       },
       {
-        "arxiv_id": "2612.40014",
-        "title": "Spikes as Needed: Energy-Efficient and Noise-Robust Distributed Neuromorphic Encoding",
-        "abstract": "Scientific sensing tasks such as seismic inversion stream raw waveforms from distributed sensor arrays at rates that saturate the wireless uplink of a centralized workflow. A recent hardware-physics co-guided distributed design closes this bandwidth wall by deploying a compact convolutional neural network (CNN) encoder per edge node, but shifts the binding constraint from communication to per-node energy. Shrinking the CNN on a general-purpose edge CPU does not recover the energy budget: sparsity at the algorithm level cuts latency, not watts. Energy proportionality instead requires a primitive whose output is inherently sparse and a substrate whose power scales with that sparsity. We therefore replace the dense CNN encoder with a spiking neural network of leaky integrate-and-fire neurons that fire only at threshold crossings (spikes as needed) on a neuromorphic substrate charging synaptic operations per spike, not per clock tick. On the 10 OpenFWI benchmarks the SNN encoder retains 94.1% of CNN reconstruction quality at 8.5% average firing rate. On an 8-receiver Loihi 2 deployment the chip running the spike-driven stages consumes 17.7 mJ per inference, about 9x below the matched-receiver Raspberry Pi 5 baseline of 162 mJ (31x in dynamic energy alone); with the host-side stem and readout and the host-neurocore link included, the complete node consumes 48 mJ, 3.4x below the Pi 5 node (5.6x in dynamic energy), at a latency well within the acquisition window. Beyond energy, the same LIF membrane attenuates sensor noise before it can reach the spike threshold, so the encoder surpasses the CNN baseline on all 10 datasets under 10 dB sensor noise. The substrate-agnostic decoder admits any CNN/SNN mix, within a few pp of the all-CNN baseline on easy-to-moderate scenes, enabling both gradual migration across the array and per-window mode switching within a node as field conditions evolve.",
+        "arxiv_id": "2612.40897",
+        "title": "How Many Bits Does Intelligence Need? A Three-Term First-Principles Law Connecting Bit-Plane Arithmetic, Fisher Water-Filling, and Decision Flips",
+        "abstract": "Low-bit LLM quantization faces two confounded obstacles: non-associative floating-point accumulation drifts across batch sizes, parallel splits, and hardware, while aggregate accuracy masks 5%--15% per-sample decision flips even when |Delta Acc| < 1 pp. We decouple computation drift from representation loss via associative fixed-point integer accumulation (Q32, KL_compute = 0) over columnar, hole-free Radix-16 INT4 bit-planes, deriving a closed-form Three-Term Master Law for the minimum average bit-width b*(M, eps) bounding correctness flips by eps: b*(M, eps) = (1/2) log_2 C_fmt + (1/2) log_2(N \\tilde\u03bb(M)) + log_2(\u03ba_corr(M) / eps). This unifies: (i) encoding efficiency C_fmt (FP4_E2M1 leads INT4 by 0.8--3.3 dB on 1-slice Gaussians, whereas hole-free 2-slice INT4 beats 2-slice FP4 by +4.8--12.3 dB and holey symmetric INT4 by +1.1--3.1 dB); (ii) Fisher curvature \\tilde\u03bb(M) with KKT water-filling over zero-copy S in {1, 2} planes; and (iii) margin geometry \u03ba_corr(M) (accuracy converges as O(KL) under Lipschitz balance while flips decay as O(KL^{1/2})). With zero fitted parameters: (1) a pre-registered N=80,000 blind test hits 0.486% and 0.483% flips vs. 0.500% target, saving 1.193 bits/param; (2) across 6 open LLMs x full 14,042 MMLU x 7 bit-widths (1.26M arm evals), 6/6 models obey KL^{1/2} (R^2_log = 0.994--0.9997, flip drop 8.77x = sqrt(76.9x)), and exact diagonal Fisher water-filling raises strictly held-out end-to-end R^2_e2e from negative (-1.20 to +0.41) to 0.986--0.9975 on 4/6 models (0.849 on 0.8B; shape 0.964 on Qwen3-8B), cutting KL 4.7x--22.0x at lower bit-width; (3) paired GSM8K (2,638 items) confirms 1-slice degrades accuracy (p < 0.04) while 2-slice removes detectable loss (p > 0.24). A 1-file CPU script reproduces core checks in 6s.",
         "authors": [
-          "Yuchen Yuan",
-          "Alberta Dadeboe",
-          "Ramashish Gaurav",
-          "Youzuo Lin",
-          "Yang Yi",
-          "Lei Yang"
+          "Keyao Zhang"
         ],
-        "published": "2026-12-23T21:40:06Z",
-        "pdf_url": "https://arxiv.org/pdf/2612.40014v1",
-        "score": 0.6116
+        "published": "2026-12-24T12:30:26Z",
+        "pdf_url": "https://arxiv.org/pdf/2612.40897v1",
+        "score": 0.5635
+      },
+      {
+        "arxiv_id": "2612.40988",
+        "title": "REFORGE: \\underline{Re}thinking KV Management \\underline{for} Efficient \\underline{Ge}nerative Recommendation Serving",
+        "abstract": "Generative recommendation (GR) has emerged as a promising paradigm for ranking over long user interaction histories, but efficient serving still remains challenging. Existing systems mainly follow two paradigms: full recomputation incurs excessive online NPU computation, while full KV caching reduces computation at the cost of a prohibitive cache footprint and expensive remote KV accesses. Moreover, KV cache optimizations from LLM serving rely on shared or similar content across requests and do not capture the heterogeneous structure of the GR history KV cache. To enable efficient long-history GR serving, we present REFORGE, a system that jointly optimizes KV management and NPU configuration. Our key insight is to manage action-KV and item-KV differently: the small action space enables intra-user reuse, while the large item space calls for hybrid caching and recomputation. Based on this insight, REFORGE makes three contributions. First, it reuses highly similar action-KV within local history windows, reducing redundant storage and memory accesses while preserving recommendation quality. Second, it combines user-activity-aware KV placement with cost-guided selective item-KV recomputation, balancing remote KV access and NPU computation. Third, it introduces an area-normalized Cube/Vector cycle metric and searches area- and power-constrained NPU configurations that better match GR execution. Evaluations on real-world recommendation datasets show that REFORGE improves serving throughput by an average of $3.035\\times$ over full KV caching with negligible accuracy loss.",
+        "authors": [
+          "Ruiyang Chen",
+          "Pingyi Huo",
+          "Zhuoran Song",
+          "Yihan Lu",
+          "Xiaolong Lin",
+          "Haozhe Jiang",
+          "Baolong Cui",
+          "Tingkai Wang",
+          "Xiaoyao Liang",
+          "Yunfei Du",
+          "Haibing Guan"
+        ],
+        "published": "2026-12-24T13:46:23Z",
+        "pdf_url": "https://arxiv.org/pdf/2612.40988v1",
+        "score": 0.5001
       }
     ]
   }
